@@ -1,0 +1,37 @@
+// Cloud-enabled build with deliberately mocked Auth/API; no hosted Supabase requests.
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright-core';
+import {createLocalDb} from '../lib/local-store.ts';
+const base=process.env.BASE_URL||'http://127.0.0.1:3231',cloud=process.env.MOCK_SUPABASE_URL||'http://127.0.0.1:54321';
+const browser=await chromium.launch({...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{}),headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--no-zygote']});
+const context=await browser.newContext({locale:'en-US',timezoneId:'Asia/Taipei'}),page=await context.newPage(),errors=[],calls=[];page.on('pageerror',e=>errors.push(e.message));
+const user={id:'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa',aud:'authenticated',role:'authenticated',email:'test@example.com',email_confirmed_at:'2026-12-01T00:00:00Z',created_at:'2026-12-01T00:00:00Z',app_metadata:{provider:'email'},user_metadata:{}};
+const token=[Buffer.from(JSON.stringify({alg:'HS256',typ:'JWT'})).toString('base64url'),Buffer.from(JSON.stringify({sub:user.id,exp:Math.floor(Date.now()/1000)+3600,aud:'authenticated',role:'authenticated'})).toString('base64url'),'mock'].join('.');
+const session={access_token:token,refresh_token:'mock-refresh',token_type:'bearer',expires_in:3600,expires_at:Math.floor(Date.now()/1000)+3600,user};
+const snapshot={...createLocalDb('en'),user_id:user.id,mode:'cloud',account:{email:user.email,pending_email:null,verified:true,providers:['email'],has_password:true,mfa_enabled:false,created_at:user.created_at,last_sign_in_at:user.created_at},security_events:[]};snapshot.profile.user_id=user.id;
+await page.route(cloud+'/**',async route=>{const req=route.request(),kind=new URL(req.url()).pathname.split('/').at(-1);const headers={'access-control-allow-origin':'*','access-control-allow-headers':'*','access-control-allow-methods':'GET,POST,PUT,OPTIONS','content-type':'application/json'};if(req.method()==='OPTIONS'||kind==='logout')return route.fulfill({status:204,headers});return route.fulfill({status:200,headers,body:JSON.stringify(kind==='token'?session:user)});});
+await page.route(base+'/api/**',async route=>{const req=route.request(),kind=new URL(req.url()).pathname.split('/').at(-1),p=req.postDataJSON();assert.ok(req.headers().authorization?.startsWith('Bearer '));calls.push({kind,p});let response={ok:true};
+ if(kind==='snapshot')response=snapshot;
+ if(kind==='username-available')response={available:p.username!=='taken_name'};
+ if(kind==='profile-save'){Object.assign(snapshot.profile,p);response=snapshot.profile;}
+ if(kind==='email-change'){assert.equal(p.password,'Renewflow2027');snapshot.account.pending_email=p.email;response={ok:true,pending_email:p.email};}
+ if(kind==='email-cancel'){assert.equal(p.password,'Renewflow2027');snapshot.account.pending_email=null;}
+ if(kind==='email-resend')assert.equal(p.password,'Renewflow2027');
+ if(kind==='password-change'){assert.equal(p.password,'Renewflow2027');assert.equal(p.new_password,'Renewflow2028');assert.equal(p.revoke_others,true);}
+ if(kind==='sessions-revoke')assert.equal(p.password,'Renewflow2027');
+ if(kind==='delete-account'){assert.equal(p.password,'Renewflow2027');assert.equal(p.confirmation,'DELETE');assert.equal(p.confirm,true);}
+ return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(response)});});
+const login=async()=>{await page.goto(base+'/profile');await page.waitForURL('**/login');await page.getByLabel('Email',{exact:true}).fill(user.email);await page.getByLabel('Password',{exact:true}).fill('Renewflow2027');await page.getByRole('button',{name:'Sign in',exact:true}).click();await page.getByRole('heading',{name:'Overview',exact:true}).waitFor();await page.locator('.sidebar nav').getByRole('button',{name:'My profile',exact:true}).click();await page.getByRole('heading',{name:'My profile',exact:true}).waitFor();};
+try{
+ await login();console.log('PASS protected Profile route and cloud login');
+ await page.getByLabel('Username',{exact:true}).fill('taken_name');await page.getByText('Username already taken',{exact:true}).waitFor();assert.ok(await page.getByRole('button',{name:'Save profile'}).isDisabled());
+ await page.getByLabel('Username',{exact:true}).fill('hugo_cloud');await page.getByText('Username available',{exact:true}).waitFor();await page.getByLabel('Display name',{exact:true}).fill('Hugo Cloud');await page.getByRole('button',{name:'Save profile'}).click();await page.getByRole('status').filter({hasText:'Saved.'}).first().waitFor();assert.equal(snapshot.profile.username,'hugo_cloud');console.log('PASS username availability, taken validation and cloud profile save');
+ const emailForm=page.locator('#profile-credentials form').first();await emailForm.getByLabel('New email',{exact:true}).fill('new@example.com');await emailForm.getByLabel('Current password',{exact:true}).fill('Renewflow2027');await emailForm.getByRole('button',{name:'Change email',exact:true}).click();await page.getByText('Pending email: new@example.com').waitFor();
+ await emailForm.getByLabel('Current password',{exact:true}).fill('Renewflow2027');await emailForm.getByRole('button',{name:'Resend verification email'}).click();await emailForm.getByText('Confirmation requested. Check your inboxes.').waitFor();
+ await emailForm.getByLabel('Current password',{exact:true}).fill('Renewflow2027');await emailForm.getByRole('button',{name:'Cancel email change'}).click();await emailForm.getByText('Pending change cancelled.').waitFor();assert.equal(snapshot.account.pending_email,null);console.log('PASS email pending confirmation, resend, cancel (mock API)');
+ const pwForm=page.locator('#profile-credentials form').nth(1);await pwForm.getByLabel('Current password',{exact:true}).fill('Renewflow2027');await pwForm.getByLabel('Set a new password',{exact:true}).fill('Renewflow2028');await pwForm.getByLabel('Repeat password',{exact:true}).fill('Renewflow2028');await pwForm.getByRole('button',{name:'Change password',exact:true}).click();await pwForm.getByText('Password changed.',{exact:true}).waitFor();console.log('PASS password rules, reauthentication fields and revoke option (mock API)');
+ const sec=page.locator('#profile-security');await sec.getByLabel('Current password',{exact:true}).fill('Renewflow2027');await sec.getByRole('button',{name:'Sign out other devices',exact:true}).click();await sec.getByText('Other sessions revoked.').waitFor();console.log('PASS revoke other sessions UI (mock API)');
+ page.once('dialog',d=>d.accept());await page.locator('#profile-danger').getByRole('button',{name:'Sign out',exact:true}).click();await page.waitForURL('**/login');console.log('PASS logout confirmation and login redirect');
+ await login();const danger=page.locator('#profile-danger'),btn=danger.getByRole('button',{name:'Permanently delete cloud account',exact:true});assert.ok(await btn.isDisabled());await danger.getByLabel('Current password',{exact:true}).fill('Renewflow2027');await danger.getByLabel('Type DELETE or your username to confirm').fill('DELETE');await danger.getByLabel('I confirm permanent deletion of my cloud account and data.').check();page.once('dialog',d=>d.accept());await btn.click();await page.waitForURL('**/login');assert.ok(calls.some(c=>c.kind==='delete-account'));console.log('PASS delete requires password, typed confirmation, checkbox, final dialog (mock API)');
+ assert.deepEqual(errors,[]);console.log('PROFILE CLOUD SMOKE: 7/7 PASS');
+}finally{await browser.close();}

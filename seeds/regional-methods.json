@@ -1,0 +1,234 @@
+[
+  {
+    "provider": "apple",
+    "region": "GLOBAL",
+    "types": [
+      "visa",
+      "mastercard",
+      "amex",
+      "apple_balance",
+      "apple_pay",
+      "paypal",
+      "mobile_billing"
+    ],
+    "verification": "candidate",
+    "source_url": "https://support.apple.com/en-us/111741",
+    "verified_at": null,
+    "method_details": "See official page for account-specific eligibility."
+  },
+  {
+    "provider": "google",
+    "region": "GLOBAL",
+    "types": [
+      "visa",
+      "mastercard",
+      "amex",
+      "jcb",
+      "google_balance",
+      "paypal",
+      "mobile_billing",
+      "regional_wallet"
+    ],
+    "verification": "candidate",
+    "source_url": "https://support.google.com/googleplay/answer/2651410",
+    "verified_at": null,
+    "method_details": "See official page for account-specific eligibility."
+  },
+  {
+    "provider": "spotify",
+    "region": "GLOBAL",
+    "types": [
+      "visa",
+      "mastercard",
+      "paypal",
+      "mobile_billing",
+      "regional_wallet",
+      "gift_card"
+    ],
+    "verification": "candidate",
+    "source_url": "https://support.spotify.com/article/payment-methods/",
+    "verified_at": null,
+    "method_details": "See official page for account-specific eligibility."
+  },
+  {
+    "provider": "google",
+    "region": "IN",
+    "types": [
+      "upi",
+      "visa",
+      "mastercard"
+    ],
+    "verification": "candidate",
+    "source_url": "https://support.google.com/googleplay/answer/2651410",
+    "verified_at": null,
+    "method_details": "See official page for account-specific eligibility."
+  },
+  {
+    "provider": "apple",
+    "region": "TW",
+    "types": [
+      "apple_balance",
+      "apple_pay",
+      "regional_wallet",
+      "mobile_billing",
+      "other"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.apple.com/en-us/111741",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "JKOPay, Apple Pay, Apple Account Balance, Chunghwa Telecom, FET, Taiwan Mobile; most credit/debit cards"
+  },
+  {
+    "provider": "apple",
+    "region": "PH",
+    "types": [
+      "regional_wallet",
+      "mobile_billing",
+      "other"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.apple.com/en-us/111741",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "GCash, ShopeePay, Smart, most credit/debit cards"
+  },
+  {
+    "provider": "google",
+    "region": "NG",
+    "types": [
+      "visa",
+      "mastercard",
+      "jcb",
+      "verve"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.google.com/googleplay/answer/2651410?co=GENIE.CountryCode%3DNG",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "Verve supported for apps, subscriptions and services; VCC not supported"
+  },
+  {
+    "provider": "netflix",
+    "region": "GLOBAL",
+    "types": [
+      "visa",
+      "mastercard",
+      "amex",
+      "discover",
+      "gift_card",
+      "paypal",
+      "regional_wallet",
+      "other"
+    ],
+    "verification": "candidate",
+    "source_url": "https://help.netflix.com/en/node/116380",
+    "verified_at": null,
+    "method_details": "General categories only; actual availability depends on country, account and recurring billing support"
+  },
+  {
+    "provider": "apple",
+    "region": "NG",
+    "types": [
+      "apple_balance",
+      "other"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.apple.com/en-us/111741",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "Apple 帳號餘額與多數信用／金融卡；實際卡種需個別確認"
+  },
+  {
+    "provider": "apple",
+    "region": "TR",
+    "types": [
+      "apple_balance",
+      "mobile_billing",
+      "other"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.apple.com/en-us/111741",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "Apple 帳號餘額；Paycell、Türk Telekom、Vodafone 電信代扣；多數卡片"
+  },
+  {
+    "provider": "apple",
+    "region": "ID",
+    "types": [
+      "apple_balance",
+      "regional_wallet",
+      "other"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.apple.com/en-us/111741",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "Apple 帳號餘額；DANA、GoPay、ShopeePay；多數卡片"
+  },
+  {
+    "provider": "apple",
+    "region": "IN",
+    "types": [
+      "apple_balance",
+      "visa",
+      "mastercard",
+      "upi",
+      "bank_transfer"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.apple.com/en-us/111741",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "UPI、Visa、Mastercard、帳號餘額；網銀及卡片有官方限制"
+  },
+  {
+    "provider": "apple",
+    "region": "VN",
+    "types": [
+      "apple_balance",
+      "regional_wallet",
+      "other"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.apple.com/en-us/111741",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "Apple 帳號餘額、MoMo、ShopeePay、VNPAY、ZaloPay、多數卡片"
+  },
+  {
+    "provider": "google",
+    "region": "ID",
+    "types": [
+      "visa",
+      "mastercard",
+      "jcb",
+      "mobile_billing",
+      "regional_wallet"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.google.com/googleplay/answer/2651410?co=GENIE.CountryCode%3DID",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "Visa、Mastercard、JCB；DANA、Doku、GoPay、OVO、ShopeePay；支援電信業者，但不一定支援訂閱"
+  },
+  {
+    "provider": "google",
+    "region": "PH",
+    "types": [
+      "regional_wallet",
+      "mobile_billing",
+      "other"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.google.com/googleplay/answer/2651410?co=GENIE.CountryCode%3DPH",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "GCash、Maya、部分電信代扣；訂閱資格依 Google Play 帳號確認"
+  },
+  {
+    "provider": "google",
+    "region": "TW",
+    "types": [
+      "amex",
+      "visa",
+      "mastercard",
+      "mobile_billing"
+    ],
+    "verification": "verified",
+    "source_url": "https://support.google.com/googleplay/answer/2651410?co=GENIE.CountryCode%3DTW",
+    "verified_at": "2026-12-24T00:00:00Z",
+    "method_details": "Amex、Visa、Mastercard；電信代扣受地區及業者限制"
+  }
+]

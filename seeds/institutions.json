@@ -1,0 +1,893 @@
+[
+  {
+    "seed_key": "ng-bank-1",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "Access Bank",
+    "name_en": "Access Bank",
+    "icon_path": "/payment-icons/ng-bank-1.svg",
+    "aliases": "Access"
+  },
+  {
+    "seed_key": "ng-bank-2",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "GTBank",
+    "name_en": "Guaranty Trust Bank",
+    "icon_path": "/payment-icons/ng-bank-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-bank-3",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "Zenith Bank",
+    "name_en": "Zenith Bank",
+    "icon_path": "/payment-icons/ng-bank-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-bank-4",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "UBA",
+    "name_en": "United Bank for Africa",
+    "icon_path": "/payment-icons/ng-bank-4.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-bank-5",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "FirstBank",
+    "name_en": "First Bank of Nigeria",
+    "icon_path": "/payment-icons/ng-bank-5.svg",
+    "aliases": "First Bank"
+  },
+  {
+    "seed_key": "ng-bank-6",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "Fidelity Bank",
+    "name_en": "Fidelity Bank",
+    "icon_path": "/payment-icons/ng-bank-6.svg",
+    "aliases": "Fidelity"
+  },
+  {
+    "seed_key": "ng-bank-7",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "FCMB",
+    "name_en": "First City Monument Bank",
+    "icon_path": "/payment-icons/ng-bank-7.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-bank-8",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "Stanbic IBTC",
+    "name_en": "Stanbic IBTC Bank",
+    "icon_path": "/payment-icons/ng-bank-8.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-bank-9",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "Wema Bank",
+    "name_en": "Wema Bank",
+    "icon_path": "/payment-icons/ng-bank-9.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-bank-10",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "Sterling Bank",
+    "name_en": "Sterling Bank",
+    "icon_path": "/payment-icons/ng-bank-10.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-1",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "Ziraat Bankası",
+    "name_en": "Ziraat Bank",
+    "icon_path": "/payment-icons/tr-bank-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-2",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "İş Bankası",
+    "name_en": "Türkiye İş Bankası",
+    "icon_path": "/payment-icons/tr-bank-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-3",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "Garanti BBVA",
+    "name_en": "Garanti BBVA",
+    "icon_path": "/payment-icons/tr-bank-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-4",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "Akbank",
+    "name_en": "Akbank",
+    "icon_path": "/payment-icons/tr-bank-4.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-5",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "Yapı Kredi",
+    "name_en": "Yapı ve Kredi Bankası",
+    "icon_path": "/payment-icons/tr-bank-5.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-6",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "VakıfBank",
+    "name_en": "VakıfBank",
+    "icon_path": "/payment-icons/tr-bank-6.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-7",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "Halkbank",
+    "name_en": "Halkbank",
+    "icon_path": "/payment-icons/tr-bank-7.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-8",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "DenizBank",
+    "name_en": "DenizBank",
+    "icon_path": "/payment-icons/tr-bank-8.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-9",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "QNB",
+    "name_en": "QNB Bank",
+    "icon_path": "/payment-icons/tr-bank-9.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-bank-10",
+    "country_code": "TR",
+    "kind": "bank",
+    "name": "TEB",
+    "name_en": "Türk Ekonomi Bankası",
+    "icon_path": "/payment-icons/tr-bank-10.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-1",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "BDO",
+    "name_en": "BDO Unibank",
+    "icon_path": "/payment-icons/ph-bank-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-2",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "BPI",
+    "name_en": "Bank of the Philippine Islands",
+    "icon_path": "/payment-icons/ph-bank-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-3",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "Metrobank",
+    "name_en": "Metropolitan Bank & Trust Company",
+    "icon_path": "/payment-icons/ph-bank-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-4",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "UnionBank",
+    "name_en": "Union Bank of the Philippines",
+    "icon_path": "/payment-icons/ph-bank-4.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-5",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "PNB",
+    "name_en": "Philippine National Bank",
+    "icon_path": "/payment-icons/ph-bank-5.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-6",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "Security Bank",
+    "name_en": "Security Bank Corporation",
+    "icon_path": "/payment-icons/ph-bank-6.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-7",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "RCBC",
+    "name_en": "Rizal Commercial Banking Corporation",
+    "icon_path": "/payment-icons/ph-bank-7.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-8",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "Chinabank",
+    "name_en": "China Banking Corporation",
+    "icon_path": "/payment-icons/ph-bank-8.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-9",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "LandBank",
+    "name_en": "Land Bank of the Philippines",
+    "icon_path": "/payment-icons/ph-bank-9.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-bank-10",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "EastWest",
+    "name_en": "East West Banking Corporation",
+    "icon_path": "/payment-icons/ph-bank-10.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-1",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "BCA",
+    "name_en": "Bank Central Asia",
+    "icon_path": "/payment-icons/id-bank-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-2",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "BRI",
+    "name_en": "Bank Rakyat Indonesia",
+    "icon_path": "/payment-icons/id-bank-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-3",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "Mandiri",
+    "name_en": "Bank Mandiri",
+    "icon_path": "/payment-icons/id-bank-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-4",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "BNI",
+    "name_en": "Bank Negara Indonesia",
+    "icon_path": "/payment-icons/id-bank-4.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-5",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "BTN",
+    "name_en": "Bank Tabungan Negara",
+    "icon_path": "/payment-icons/id-bank-5.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-6",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "CIMB Niaga",
+    "name_en": "Bank CIMB Niaga",
+    "icon_path": "/payment-icons/id-bank-6.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-7",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "Danamon",
+    "name_en": "Bank Danamon Indonesia",
+    "icon_path": "/payment-icons/id-bank-7.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-8",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "PermataBank",
+    "name_en": "Bank Permata",
+    "icon_path": "/payment-icons/id-bank-8.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-9",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "OCBC",
+    "name_en": "Bank OCBC NISP",
+    "icon_path": "/payment-icons/id-bank-9.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-bank-10",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "Maybank",
+    "name_en": "Bank Maybank Indonesia",
+    "icon_path": "/payment-icons/id-bank-10.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-bank-1",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "中國信託",
+    "name_en": "CTBC Bank",
+    "icon_path": "/payment-icons/tw-bank-1.svg",
+    "aliases": "CTBC"
+  },
+  {
+    "seed_key": "tw-bank-2",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "國泰世華",
+    "name_en": "Cathay United Bank",
+    "icon_path": "/payment-icons/tw-bank-2.svg",
+    "aliases": "Cathay"
+  },
+  {
+    "seed_key": "tw-bank-3",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "玉山銀行",
+    "name_en": "E.SUN Commercial Bank",
+    "icon_path": "/payment-icons/tw-bank-3.svg",
+    "aliases": "E.SUN"
+  },
+  {
+    "seed_key": "tw-bank-4",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "台新銀行",
+    "name_en": "Taishin International Bank",
+    "icon_path": "/payment-icons/tw-bank-4.svg",
+    "aliases": "Taishin"
+  },
+  {
+    "seed_key": "tw-bank-5",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "台北富邦",
+    "name_en": "Taipei Fubon Commercial Bank",
+    "icon_path": "/payment-icons/tw-bank-5.svg",
+    "aliases": "Fubon"
+  },
+  {
+    "seed_key": "tw-bank-6",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "兆豐銀行",
+    "name_en": "Mega International Commercial Bank",
+    "icon_path": "/payment-icons/tw-bank-6.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-bank-7",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "第一銀行",
+    "name_en": "First Commercial Bank",
+    "icon_path": "/payment-icons/tw-bank-7.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-bank-8",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "合作金庫",
+    "name_en": "Taiwan Cooperative Bank",
+    "icon_path": "/payment-icons/tw-bank-8.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-bank-9",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "台灣銀行",
+    "name_en": "Bank of Taiwan",
+    "icon_path": "/payment-icons/tw-bank-9.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-bank-10",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "永豐銀行",
+    "name_en": "Bank SinoPac",
+    "icon_path": "/payment-icons/tw-bank-10.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-bank-1",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "Vietcombank",
+    "name_en": "Joint Stock Commercial Bank for Foreign Trade of Vietnam",
+    "icon_path": "/payment-icons/vn-bank-1.svg",
+    "aliases": "VCB"
+  },
+  {
+    "seed_key": "vn-bank-2",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "VietinBank",
+    "name_en": "Vietnam Joint Stock Commercial Bank for Industry and Trade",
+    "icon_path": "/payment-icons/vn-bank-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-bank-3",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "BIDV",
+    "name_en": "Bank for Investment and Development of Vietnam",
+    "icon_path": "/payment-icons/vn-bank-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-bank-4",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "Agribank",
+    "name_en": "Vietnam Bank for Agriculture and Rural Development",
+    "icon_path": "/payment-icons/vn-bank-4.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-bank-5",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "Techcombank",
+    "name_en": "Vietnam Technological and Commercial Joint Stock Bank",
+    "icon_path": "/payment-icons/vn-bank-5.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-bank-6",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "MB Bank",
+    "name_en": "Military Commercial Joint Stock Bank",
+    "icon_path": "/payment-icons/vn-bank-6.svg",
+    "aliases": "MB"
+  },
+  {
+    "seed_key": "vn-bank-7",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "ACB",
+    "name_en": "Asia Commercial Bank",
+    "icon_path": "/payment-icons/vn-bank-7.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-bank-8",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "VPBank",
+    "name_en": "Vietnam Prosperity Joint Stock Commercial Bank",
+    "icon_path": "/payment-icons/vn-bank-8.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-bank-9",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "TPBank",
+    "name_en": "Tien Phong Commercial Joint Stock Bank",
+    "icon_path": "/payment-icons/vn-bank-9.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-bank-10",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "Sacombank",
+    "name_en": "Saigon Thuong Tin Commercial Joint Stock Bank",
+    "icon_path": "/payment-icons/vn-bank-10.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-wallet-1",
+    "country_code": "NG",
+    "kind": "wallet",
+    "name": "OPay",
+    "name_en": "OPay",
+    "icon_path": "/payment-icons/ng-wallet-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-wallet-2",
+    "country_code": "NG",
+    "kind": "wallet",
+    "name": "PalmPay",
+    "name_en": "PalmPay",
+    "icon_path": "/payment-icons/ng-wallet-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-wallet-3",
+    "country_code": "NG",
+    "kind": "wallet",
+    "name": "Paga",
+    "name_en": "Paga",
+    "icon_path": "/payment-icons/ng-wallet-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-wallet-4",
+    "country_code": "NG",
+    "kind": "fintech",
+    "name": "Grey",
+    "name_en": "Grey",
+    "icon_path": "/payment-icons/ng-wallet-4.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-wallet-5",
+    "country_code": "NG",
+    "kind": "fintech",
+    "name": "Chipper Cash",
+    "name_en": "Chipper Cash",
+    "icon_path": "/payment-icons/ng-wallet-5.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-wallet-1",
+    "country_code": "TR",
+    "kind": "wallet",
+    "name": "Papara",
+    "name_en": "Papara",
+    "icon_path": "/payment-icons/tr-wallet-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-wallet-2",
+    "country_code": "TR",
+    "kind": "wallet",
+    "name": "ininal",
+    "name_en": "ininal",
+    "icon_path": "/payment-icons/tr-wallet-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tr-wallet-3",
+    "country_code": "TR",
+    "kind": "wallet",
+    "name": "Paycell",
+    "name_en": "Paycell",
+    "icon_path": "/payment-icons/tr-wallet-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-wallet-1",
+    "country_code": "PH",
+    "kind": "wallet",
+    "name": "GCash",
+    "name_en": "GCash",
+    "icon_path": "/payment-icons/ph-wallet-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-wallet-2",
+    "country_code": "PH",
+    "kind": "wallet",
+    "name": "Maya",
+    "name_en": "Maya",
+    "icon_path": "/payment-icons/ph-wallet-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-wallet-1",
+    "country_code": "ID",
+    "kind": "wallet",
+    "name": "DANA",
+    "name_en": "DANA",
+    "icon_path": "/payment-icons/id-wallet-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-wallet-2",
+    "country_code": "ID",
+    "kind": "wallet",
+    "name": "OVO",
+    "name_en": "OVO",
+    "icon_path": "/payment-icons/id-wallet-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-wallet-3",
+    "country_code": "ID",
+    "kind": "wallet",
+    "name": "GoPay",
+    "name_en": "GoPay",
+    "icon_path": "/payment-icons/id-wallet-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-wallet-4",
+    "country_code": "ID",
+    "kind": "wallet",
+    "name": "ShopeePay",
+    "name_en": "ShopeePay",
+    "icon_path": "/payment-icons/id-wallet-4.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-wallet-1",
+    "country_code": "TW",
+    "kind": "wallet",
+    "name": "LINE Pay",
+    "name_en": "LINE Pay",
+    "icon_path": "/payment-icons/tw-wallet-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-wallet-2",
+    "country_code": "TW",
+    "kind": "wallet",
+    "name": "街口支付",
+    "name_en": "JKOPay",
+    "icon_path": "/payment-icons/tw-wallet-2.svg",
+    "aliases": "JKOPay"
+  },
+  {
+    "seed_key": "tw-wallet-3",
+    "country_code": "TW",
+    "kind": "wallet",
+    "name": "悠遊付",
+    "name_en": "Easy Wallet",
+    "icon_path": "/payment-icons/tw-wallet-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-wallet-1",
+    "country_code": "VN",
+    "kind": "wallet",
+    "name": "MoMo",
+    "name_en": "MoMo",
+    "icon_path": "/payment-icons/vn-wallet-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-wallet-2",
+    "country_code": "VN",
+    "kind": "wallet",
+    "name": "ZaloPay",
+    "name_en": "ZaloPay",
+    "icon_path": "/payment-icons/vn-wallet-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-wallet-3",
+    "country_code": "VN",
+    "kind": "wallet",
+    "name": "VNPay",
+    "name_en": "VNPay",
+    "icon_path": "/payment-icons/vn-wallet-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "global-wallet-1",
+    "country_code": "GLOBAL",
+    "kind": "fintech",
+    "name": "Wise",
+    "name_en": "Wise",
+    "icon_path": "/payment-icons/global-wallet-1.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "global-wallet-2",
+    "country_code": "GLOBAL",
+    "kind": "fintech",
+    "name": "Revolut",
+    "name_en": "Revolut",
+    "icon_path": "/payment-icons/global-wallet-2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "global-wallet-3",
+    "country_code": "GLOBAL",
+    "kind": "wallet",
+    "name": "PayPal",
+    "name_en": "PayPal",
+    "icon_path": "/payment-icons/global-wallet-3.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "global-wallet-4",
+    "country_code": "GLOBAL",
+    "kind": "fintech",
+    "name": "Payoneer",
+    "name_en": "Payoneer",
+    "icon_path": "/payment-icons/global-wallet-4.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-extra-203a8abd",
+    "country_code": "NG",
+    "kind": "bank",
+    "name": "Providus Bank",
+    "name_en": "Providus",
+    "icon_path": "/payment-icons/ng-extra-203a8abd.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-extra-f2cc6496",
+    "country_code": "NG",
+    "kind": "fintech",
+    "name": "Timon",
+    "name_en": "Timon",
+    "icon_path": "/payment-icons/ng-extra-f2cc6496.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-extra-dbf2e5bc",
+    "country_code": "NG",
+    "kind": "fintech",
+    "name": "YangaPlug",
+    "name_en": "YangaPlug",
+    "icon_path": "/payment-icons/ng-extra-dbf2e5bc.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-extra-405e08e2",
+    "country_code": "NG",
+    "kind": "fintech",
+    "name": "GoMoney",
+    "name_en": "GoMoney",
+    "icon_path": "/payment-icons/ng-extra-405e08e2.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-extra-28a0b00a",
+    "country_code": "NG",
+    "kind": "fintech",
+    "name": "Kuda",
+    "name_en": "Kuda",
+    "icon_path": "/payment-icons/ng-extra-28a0b00a.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ng-extra-f465788d",
+    "country_code": "NG",
+    "kind": "fintech",
+    "name": "Moniepoint",
+    "name_en": "Moniepoint",
+    "icon_path": "/payment-icons/ng-extra-f465788d.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "ph-extra-73d22aa5",
+    "country_code": "PH",
+    "kind": "bank",
+    "name": "GoTyme Bank",
+    "name_en": "GoTyme",
+    "icon_path": "/payment-icons/ph-extra-73d22aa5.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "id-extra-a3256ceb",
+    "country_code": "ID",
+    "kind": "bank",
+    "name": "Bank Hana",
+    "name_en": "Hana",
+    "icon_path": "/payment-icons/id-extra-a3256ceb.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-extra-0f0e8599",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "LINE Bank",
+    "name_en": "LINE Bank",
+    "icon_path": "/payment-icons/tw-extra-0f0e8599.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-extra-be6aee88",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "將來銀行",
+    "name_en": "Next Bank",
+    "icon_path": "/payment-icons/tw-extra-be6aee88.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-extra-3f03fe11",
+    "country_code": "TW",
+    "kind": "other",
+    "name": "中華郵政",
+    "name_en": "Chunghwa Post",
+    "icon_path": "/payment-icons/tw-extra-3f03fe11.svg",
+    "aliases": "Post"
+  },
+  {
+    "seed_key": "tw-extra-c4cdf17b",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "匯豐銀行",
+    "name_en": "HSBC",
+    "icon_path": "/payment-icons/tw-extra-c4cdf17b.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "tw-extra-041a2c67",
+    "country_code": "TW",
+    "kind": "bank",
+    "name": "陽信銀行",
+    "name_en": "Sunny Bank",
+    "icon_path": "/payment-icons/tw-extra-041a2c67.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-extra-4c0b46a6",
+    "country_code": "VN",
+    "kind": "bank",
+    "name": "Shinhan Bank Vietnam",
+    "name_en": "Shinhan",
+    "icon_path": "/payment-icons/vn-extra-4c0b46a6.svg",
+    "aliases": ""
+  },
+  {
+    "seed_key": "vn-extra-b5d0fef1",
+    "country_code": "VN",
+    "kind": "fintech",
+    "name": "Timo",
+    "name_en": "Timo",
+    "icon_path": "/payment-icons/vn-extra-b5d0fef1.svg",
+    "aliases": ""
+  }
+]

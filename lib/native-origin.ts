@@ -1,0 +1,1 @@
+export function nativeOriginEnabled(origin:string|null,env:{ENABLE_ANDROID_API?:string;ENABLE_IOS_API?:string}){return (origin==='https://localhost'&&env.ENABLE_ANDROID_API==='true')||(origin==='capacitor://localhost'&&env.ENABLE_IOS_API==='true');}

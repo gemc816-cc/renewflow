@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {nextRenewal,anchorFor,reminderDates} from '../lib/renewal.ts';
+import {orderPayments,searchCurrencies} from '../lib/catalog.ts';
+import {pushEndpointAllowed} from '../lib/platform.ts';
+test('Jan31 clamps to Feb then restores Mar31',()=>{const a=anchorFor('2027-01-31');const b=nextRenewal('2027-01-31',{unit:'month',interval:1},a);assert.equal(b,'2027-02-28');assert.equal(nextRenewal(b,{unit:'month',interval:1},a),'2027-03-31');});
+test('leap annual anchor',()=>{const a=anchorFor('2024-02-29');assert.equal(nextRenewal('2027-02-28',{unit:'month',interval:12},a),'2028-02-29');});
+test('explicit end-of-month anchor',()=>assert.equal(nextRenewal('2027-04-30',{unit:'month',interval:1},anchorFor('2027-04-30',true)),'2027-05-31'));
+test('3/6/12 months and custom days',()=>{assert.equal(nextRenewal('2026-11-30',{unit:'month',interval:3}),'2027-02-28');assert.equal(nextRenewal('2026-12-31',{unit:'month',interval:6}),'2027-06-30');assert.equal(nextRenewal('2026-12-31',{unit:'day',interval:1}),'2027-01-01');});
+test('invalid input',()=>{assert.throws(()=>nextRenewal('2026-02-30',{unit:'month',interval:1}));assert.throws(()=>nextRenewal('2026-02-28',{unit:'month',interval:2}));});
+test('D-1 crosses year',()=>assert.deepEqual(reminderDates('2027-01-01'),[{offset:1,date:'2026-12-31'},{offset:0,date:'2027-01-01'}]));
+test('primary and backups unique',()=>{assert.deepEqual(orderPayments('a',['b','c']),['a','b','c']);assert.throws(()=>orderPayments('a',['a']));assert.throws(()=>orderPayments(null,['b']));});
+test('currency search names / pinned order',()=>{const a={code:'TWD',name_en:'New Taiwan Dollar',name_zh:'新臺幣',countries:['TW'],country_names:['台灣'],pin_order:6,minor_units:2,active:true};const b={...a,code:'NGN',name_en:'Nigerian Naira',name_zh:'奈及利亞奈拉',countries:['NG'],pin_order:1,country_names:['奈及利亞']};assert.equal(searchCurrencies([a,b])[0].code,'NGN');assert.equal(searchCurrencies([a,b],'台灣')[0].code,'TWD');});
+test('push endpoint allowlist',()=>{assert.ok(pushEndpointAllowed('https://fcm.googleapis.com/fcm/send/example'));assert.ok(!pushEndpointAllowed('https://fcm.googleapis.com.evil.test'));assert.ok(!pushEndpointAllowed('http://localhost'));});

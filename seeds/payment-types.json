@@ -1,0 +1,146 @@
+[
+  {
+    "code": "visa",
+    "label": "Visa",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-visa.svg"
+  },
+  {
+    "code": "mastercard",
+    "label": "Mastercard",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-mastercard.svg"
+  },
+  {
+    "code": "jcb",
+    "label": "JCB",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-jcb.svg"
+  },
+  {
+    "code": "unionpay",
+    "label": "UnionPay",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-unionpay.svg"
+  },
+  {
+    "code": "amex",
+    "label": "American Express",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-amex.svg"
+  },
+  {
+    "code": "verve",
+    "label": "Verve",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-verve.svg"
+  },
+  {
+    "code": "discover",
+    "label": "Discover",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-discover.svg"
+  },
+  {
+    "code": "diners",
+    "label": "Diners Club",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-diners.svg"
+  },
+  {
+    "code": "troy",
+    "label": "TROY",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-troy.svg"
+  },
+  {
+    "code": "rupay",
+    "label": "RuPay",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-rupay.svg"
+  },
+  {
+    "code": "eftpos",
+    "label": "eftpos",
+    "kind": "card",
+    "icon_path": "/payment-icons/type-eftpos.svg"
+  },
+  {
+    "code": "paypal",
+    "label": "PayPal",
+    "kind": "wallet",
+    "icon_path": "/payment-icons/type-paypal.svg"
+  },
+  {
+    "code": "apple_balance",
+    "label": "Apple Account Balance",
+    "kind": "balance",
+    "icon_path": "/payment-icons/type-apple_balance.svg"
+  },
+  {
+    "code": "google_balance",
+    "label": "Google Play Balance",
+    "kind": "balance",
+    "icon_path": "/payment-icons/type-google_balance.svg"
+  },
+  {
+    "code": "apple_pay",
+    "label": "Apple Pay",
+    "kind": "wallet",
+    "icon_path": "/payment-icons/type-apple_pay.svg"
+  },
+  {
+    "code": "google_pay",
+    "label": "Google Pay",
+    "kind": "wallet",
+    "icon_path": "/payment-icons/type-google_pay.svg"
+  },
+  {
+    "code": "mobile_billing",
+    "label": "電信代扣",
+    "kind": "carrier",
+    "icon_path": "/payment-icons/type-mobile_billing.svg"
+  },
+  {
+    "code": "bank_transfer",
+    "label": "銀行轉帳",
+    "kind": "transfer",
+    "icon_path": "/payment-icons/type-bank_transfer.svg"
+  },
+  {
+    "code": "direct_debit",
+    "label": "銀行帳戶扣款",
+    "kind": "transfer",
+    "icon_path": "/payment-icons/type-direct_debit.svg"
+  },
+  {
+    "code": "gift_card",
+    "label": "禮品卡",
+    "kind": "voucher",
+    "icon_path": "/payment-icons/type-gift_card.svg"
+  },
+  {
+    "code": "regional_wallet",
+    "label": "區域電子錢包",
+    "kind": "wallet",
+    "icon_path": "/payment-icons/type-regional_wallet.svg"
+  },
+  {
+    "code": "upi",
+    "label": "UPI",
+    "kind": "transfer",
+    "icon_path": "/payment-icons/type-upi.svg"
+  },
+  {
+    "code": "pix",
+    "label": "Pix",
+    "kind": "transfer",
+    "icon_path": "/payment-icons/type-pix.svg"
+  },
+  {
+    "code": "other",
+    "label": "其他",
+    "kind": "other",
+    "icon_path": "/payment-icons/type-other.svg"
+  }
+]

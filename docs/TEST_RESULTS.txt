@@ -1,0 +1,516 @@
+Renewflow v0.7.0 — Actual validation outputs
+Node v24.24.0 / npm 11.21.3. Linux environment, no macOS/Xcode/CocoaPods. Clean builds passed. cap sync ios copied web assets/updated plugin config; skips pod install and Xcode clean. No IPA, .xcarchive, signed IPA or TestFlight upload produced; no hosted workflows were executed. Native browser checks simulate bridge, not device.
+
+=== Clean local npm ci, strict typecheck, 41 tests, Next build, native static builds, Android + iOS sync ===
+=== Clean local ===
+v24.24.0
+11.21.3
+$ npm ci
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 179 packages in 14s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+$ npm run typecheck
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 typecheck
+> tsc --noEmit
+
+$ npm test
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 test
+> node --experimental-strip-types --test tests/*.test.ts
+
+✔ password rules, reset redirect, and friendly auth error mapping (1.645161ms)
+✔ auth route gate blocks unverified, preserves local, isolates recovery (0.2151ms)
+✔ cloud transport uses latest access token, no cookie auth and no automatic replay (4.388731ms)
+✔ stale response from old account or older request cannot replace snapshot (0.192676ms)
+✔ migration excludes seeds, user_id, icons and unknown payment credentials (29.513568ms)
+✔ migration rejects malformed data and retains local data on failures or concurrent changes (2.646811ms)
+✔ ten pins exactly and unique ISO candidates (2.378852ms)
+✔ all requested institutions discoverable (1.022748ms)
+✔ service and payment asset paths all exist (3.734506ms)
+✔ at least requested card brands and apps (0.49972ms)
+✔ PostgreSQL migrations 001–004: profile backfill, case-insensitive username, RLS, cancel email tokens, import rollback, account cascade (2392.295056ms)
+✔ Jan31 clamps to Feb then restores Mar31 (2.729886ms)
+✔ leap annual anchor (0.339694ms)
+✔ explicit end-of-month anchor (0.333321ms)
+✔ 3/6/12 months and custom days (0.214771ms)
+✔ invalid input (0.405795ms)
+✔ D-1 crosses year (1.033039ms)
+✔ primary and backups unique (0.401519ms)
+✔ currency search names / pinned order (26.908823ms)
+✔ push endpoint allowlist (0.784787ms)
+✔ nine complete nonempty catalogs with identical interpolation variables (14.583017ms)
+✔ locale normalization and fallback (0.265026ms)
+✔ all nine templates localize both reminder days and body (0.516476ms)
+✔ dynamic UI interpolation and localized errors (0.484486ms)
+✔ date and money depend on locale, canonical amount normalized (24.03182ms)
+✔ currency search uses locale-specific names and country without losing pinned order (22.137547ms)
+✔ literal t() keys in major components exist in all catalogs (0.974086ms)
+✔ iOS and Android CORS opt-ins remain independent; never accept null or arbitrary host (1.021913ms)
+✔ local storage catalogs and default no-auth snapshot (3.153798ms)
+✔ local create/update payment priority and optimistic revision (27.313475ms)
+✔ local reminders D-1/D0 and once per cycle/channel (2.521918ms)
+✔ local confirm idempotency, anchor restoration, transaction and audit (3.447842ms)
+✔ local failure, pause and soft deletion (4.285279ms)
+✔ local persistence, locale selection and disallow external channels (7.950147ms)
+✔ Android callbacks allow only known paths and PKCE code, not bearer tokens (2.127305ms)
+✔ remote API origin enforces HTTPS and rejects credential/path injection (0.52367ms)
+✔ username case normalization, reserved words, boundary and no whitespace (2.724508ms)
+✔ personal fields, cooldown and deterministic avatar (0.39383ms)
+✔ avatar file, dimensions and actual JPEG validation (30.551049ms)
+✔ local v0.4 backfill and v0.5 save, reload, avatar remove and delete confirmation (30.623221ms)
+✔ email and delete confirmation validation (1.266866ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2876.121476
+$ npm run build
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 build
+> next build
+
+▲ Next.js 16.5.3 (Turbopack)
+✓ Running next.config.ts took 33ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.6s
+  Running TypeScript ...
+  Finished TypeScript in 4.6s ...
+  Collecting page data using 8 workers ...
+  Generating static pages using 8 workers (0/4) ...
+  Generating static pages using 8 workers (1/4) 
+  Generating static pages using 8 workers (2/4) 
+  Generating static pages using 8 workers (3/4) 
+✓ Generating static pages using 8 workers (4/4) in 176ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /_not-found
+├ ƒ /[[...view]]
+├ ƒ /api/[resource]
+├ ƒ /api/cron/reminders
+├ ○ /auth/android-email-change
+└ ○ /manifest.webmanifest
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+$ npm run build:android
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 build:android
+> vite build --config vite.config.ts
+
+vite v7.3.8 building client environment for production...
+transforming...
+components/I18nProvider.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/I18nProvider.tsx" was ignored.
+components/Renewflow.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/Renewflow.tsx" was ignored.
+components/PwaControls.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/PwaControls.tsx" was ignored.
+components/CloudSettings.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/CloudSettings.tsx" was ignored.
+components/AuthPanel.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/AuthPanel.tsx" was ignored.
+components/ProfilePage.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/ProfilePage.tsx" was ignored.
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 1890 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) /tmp/rf07-clean/node_modules/@capacitor/filesystem/dist/esm/index.js is dynamically imported by /tmp/rf07-clean/lib/native-platform.ts but also statically imported by /tmp/rf07-clean/native/main.tsx, dynamic import will not move module into another chunk.
+
+computing gzip size...
+../native-dist/index.html                   0.79 kB │ gzip:   0.43 kB
+../native-dist/assets/index-CzTOE5Nn.css   13.95 kB │ gzip:   4.03 kB
+../native-dist/assets/esm-BHv-bob6.js       0.33 kB │ gzip:   0.24 kB
+../native-dist/assets/web-tVX2Mr6Z.js       0.36 kB │ gzip:   0.25 kB
+../native-dist/assets/web-BgYTzOci.js       0.38 kB │ gzip:   0.25 kB
+../native-dist/assets/web-CFJscAEk.js       0.76 kB │ gzip:   0.35 kB
+../native-dist/assets/web-CPwyVppQ.js       8.67 kB │ gzip:   2.95 kB
+../native-dist/assets/index-BW-a6ccV.js   697.69 kB │ gzip: 211.22 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 3.12s
+$ npx cap sync android
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+✔ Copying web assets from native-dist to android/app/src/main/assets/public in 27.10ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 580.86μs
+✔ copy android in 50.89ms
+✔ Updating Android plugins in 3.93ms
+[info] Found 4 Capacitor plugins for android:
+       @capacitor/app@7.1.2
+       @capacitor/browser@7.0.5
+       @capacitor/filesystem@7.1.9
+       @capacitor/share@7.0.4
+✔ update android in 89.63ms
+[info] Sync finished in 0.164s
+$ npm run build:ios
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 build:ios
+> vite build --config vite.config.ts
+
+vite v7.3.8 building client environment for production...
+transforming...
+components/I18nProvider.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/I18nProvider.tsx" was ignored.
+components/Renewflow.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/Renewflow.tsx" was ignored.
+components/AuthPanel.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/AuthPanel.tsx" was ignored.
+components/CloudSettings.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/CloudSettings.tsx" was ignored.
+components/PwaControls.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/PwaControls.tsx" was ignored.
+components/ProfilePage.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/ProfilePage.tsx" was ignored.
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 1890 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) /tmp/rf07-clean/node_modules/@capacitor/filesystem/dist/esm/index.js is dynamically imported by /tmp/rf07-clean/lib/native-platform.ts but also statically imported by /tmp/rf07-clean/native/main.tsx, dynamic import will not move module into another chunk.
+
+computing gzip size...
+../native-dist/index.html                   0.79 kB │ gzip:   0.43 kB
+../native-dist/assets/index-CzTOE5Nn.css   13.95 kB │ gzip:   4.03 kB
+../native-dist/assets/esm-BHv-bob6.js       0.33 kB │ gzip:   0.24 kB
+../native-dist/assets/web-tVX2Mr6Z.js       0.36 kB │ gzip:   0.25 kB
+../native-dist/assets/web-BgYTzOci.js       0.38 kB │ gzip:   0.25 kB
+../native-dist/assets/web-CFJscAEk.js       0.76 kB │ gzip:   0.35 kB
+../native-dist/assets/web-CPwyVppQ.js       8.67 kB │ gzip:   2.95 kB
+../native-dist/assets/index-BW-a6ccV.js   697.69 kB │ gzip: 211.22 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 3.33s
+$ npx cap sync ios
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+✔ Copying web assets from native-dist to ios/App/App/public in 21.46ms
+✔ Creating capacitor.config.json in ios/App/App in 537.15μs
+✔ copy ios in 43.75ms
+✔ Updating iOS plugins in 3.63ms
+[warn] Skipping pod install because CocoaPods is not installed
+[warn] Unable to find "xcodebuild". Skipping xcodebuild clean step...
+✔ Updating iOS native dependencies with pod install in 4.88ms
+[info] Found 4 Capacitor plugins for ios:
+       @capacitor/app@7.1.2
+       @capacitor/browser@7.0.5
+       @capacitor/filesystem@7.1.9
+       @capacitor/share@7.0.4
+✔ update ios in 32.85ms
+[info] Sync finished in 0.108s
+LOCAL CHECKS COMPLETE
+
+=== Clean cloud config native static build + sync, Next mock cloud build ===
+=== Clean cloud ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 179 packages in 11s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 build:ios
+> vite build --config vite.config.ts
+
+vite v7.3.8 building client environment for production...
+transforming...
+components/I18nProvider.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/I18nProvider.tsx" was ignored.
+components/Renewflow.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/Renewflow.tsx" was ignored.
+components/CloudSettings.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/CloudSettings.tsx" was ignored.
+components/AuthPanel.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/AuthPanel.tsx" was ignored.
+components/PwaControls.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/PwaControls.tsx" was ignored.
+components/ProfilePage.tsx (1:0): Module level directives cause errors when bundled, "use client" in "components/ProfilePage.tsx" was ignored.
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 1890 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) /tmp/rf07-cloud/node_modules/@capacitor/filesystem/dist/esm/index.js is dynamically imported by /tmp/rf07-cloud/lib/native-platform.ts but also statically imported by /tmp/rf07-cloud/native/main.tsx, dynamic import will not move module into another chunk.
+
+computing gzip size...
+../native-dist/index.html                   0.91 kB │ gzip:   0.46 kB
+../native-dist/assets/index-CzTOE5Nn.css   13.95 kB │ gzip:   4.03 kB
+../native-dist/assets/esm-CQ9ONbLG.js       0.33 kB │ gzip:   0.23 kB
+../native-dist/assets/web-Czesumgm.js       0.36 kB │ gzip:   0.25 kB
+../native-dist/assets/web-BZgQ8-m9.js       0.38 kB │ gzip:   0.25 kB
+../native-dist/assets/web-wmLdicVA.js       0.76 kB │ gzip:   0.35 kB
+../native-dist/assets/web-B7ooXNDE.js       8.67 kB │ gzip:   2.95 kB
+../native-dist/assets/index-D9gxxVNc.js   928.83 kB │ gzip: 272.48 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.35s
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+✔ Copying web assets from native-dist to ios/App/App/public in 21.00ms
+✔ Creating capacitor.config.json in ios/App/App in 612.01μs
+✔ copy ios in 46.55ms
+✔ Updating iOS plugins in 7.31ms
+[warn] Skipping pod install because CocoaPods is not installed
+[warn] Unable to find "xcodebuild". Skipping xcodebuild clean step...
+✔ Updating iOS native dependencies with pod install in 11.24ms
+[info] Found 4 Capacitor plugins for ios:
+       @capacitor/app@7.1.2
+       @capacitor/browser@7.0.5
+       @capacitor/filesystem@7.1.9
+       @capacitor/share@7.0.4
+✔ update ios in 63.42ms
+[info] Sync finished in 0.152s
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+✔ Copying web assets from native-dist to android/app/src/main/assets/public in 27.63ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 596.99μs
+✔ copy android in 46.59ms
+✔ Updating Android plugins in 3.68ms
+[info] Found 4 Capacitor plugins for android:
+       @capacitor/app@7.1.2
+       @capacitor/browser@7.0.5
+       @capacitor/filesystem@7.1.9
+       @capacitor/share@7.0.4
+✔ update android in 39.86ms
+[info] Sync finished in 0.112s
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 build
+> next build
+
+▲ Next.js 16.5.3 (Turbopack)
+✓ Running next.config.ts took 37ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.8s
+  Running TypeScript ...
+  Finished TypeScript in 5.5s ...
+  Collecting page data using 8 workers ...
+  Generating static pages using 8 workers (0/4) ...
+  Generating static pages using 8 workers (1/4) 
+  Generating static pages using 8 workers (2/4) 
+  Generating static pages using 8 workers (3/4) 
+✓ Generating static pages using 8 workers (4/4) in 249ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /_not-found
+├ ƒ /[[...view]]
+├ ƒ /api/[resource]
+├ ƒ /api/cron/reminders
+├ ○ /auth/android-email-change
+└ ○ /manifest.webmanifest
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+CLOUD BUILDS COMPLETE
+
+=== Web local regression ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 test:browser
+> node scripts/smoke-browser.mjs
+
+PASS no Supabase credentials: local dashboard without login
+PASS all 9 locales: settings title, form labels, document.lang, persistent profile
+PASS Vietnamese locale survives reload
+PASS created local Visa payment method
+PASS created local subscription and displayed saved amount/date
+PASS confirmed renewal, 31 Jan -> 28 Feb, transaction and local storage survive reload
+PASS no uncaught browser errors
+BROWSER SMOKE: 7/7 PASS
+
+=== Web local profile ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 test:profile-browser
+> node scripts/smoke-profile-browser.mjs
+
+PASS local display name, username, bio, immediate navigation update and reload
+PASS local PNG preview, center crop 256px JPEG, avatar persist/remove
+PASS unsaved changes guard
+PASS responsive mobile account entry and no horizontal overflow
+PASS localized profile (Japanese and English)
+PASS JSON data download
+PASS protected local deletion, reset to fresh local profile
+PROFILE LOCAL SMOKE: 7/7 PASS
+
+=== Web Auth (mock) ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 test:auth-browser
+> node scripts/smoke-auth-browser.mjs
+
+PASS unauthenticated protected page redirects to login
+PASS signup and resend verification requests (mock Auth)
+PASS password recovery email request (mock Auth)
+PASS login and persisted browser session (mock Auth/API)
+PASS expired stored session refresh (mock Auth)
+PASS migration UI: success, repeated skip, local backup retained (mock API)
+PASS cloud/local mode switch preserves local backup
+PASS recovery link establishes session, sets password, signs out (mock Auth)
+AUTH BROWSER SMOKE: 8/8 PASS
+
+=== Web cloud Profile (mock) ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 test:profile-cloud
+> node scripts/smoke-profile-cloud.mjs
+
+PASS protected Profile route and cloud login
+PASS username availability, taken validation and cloud profile save
+PASS email pending confirmation, resend, cancel (mock API)
+PASS password rules, reauthentication fields and revoke option (mock API)
+PASS revoke other sessions UI (mock API)
+PASS logout confirmation and login redirect
+PASS delete requires password, typed confirmation, checkbox, final dialog (mock API)
+PROFILE CLOUD SMOKE: 7/7 PASS
+
+=== Native static Chromium preview ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 test:android-browser
+> node scripts/smoke-android-browser.mjs
+
+PASS no Supabase credentials: local dashboard without login
+PASS all 9 locales: settings title, form labels, document.lang, persistent profile
+PASS Vietnamese locale survives reload
+PASS created local Visa payment method
+PASS created local subscription and displayed saved amount/date
+PASS confirmed renewal, 31 Jan -> 28 Feb, transaction and local storage survive reload
+PASS no uncaught browser errors
+BROWSER SMOKE: 7/7 PASS
+PASS local display name, username, bio, immediate navigation update and reload
+PASS local PNG preview, center crop 256px JPEG, avatar persist/remove
+PASS unsaved changes guard
+PASS responsive mobile account entry and no horizontal overflow
+PASS localized profile (Japanese and English)
+PASS JSON data download
+PASS protected local deletion, reset to fresh local profile
+PROFILE LOCAL SMOKE: 7/7 PASS
+
+=== Native Android cloud simulated bridge + mock API ===
+PASS native PKCE recovery request uses custom scheme & code challenge (mock)
+PASS native cloud fetch uses configured remote HTTPS API with bearer token (mock)
+PASS native push controls omitted
+ANDROID CLOUD MOCK: 3/3 PASS
+
+=== Native iOS cloud simulated bridge + mock API ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 test:ios-cloud
+> node scripts/smoke-ios-cloud.mjs
+
+PASS native PKCE recovery request uses custom scheme & code challenge (mock)
+PASS native cloud fetch uses configured remote HTTPS API with bearer token (mock)
+PASS native push controls omitted
+IOS CLOUD MOCK: 3/3 PASS
+
+=== iOS user-agent PWA, offline opt-in snapshot, real Chromium service worker ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> renewflow@0.7.0 test:ios-pwa
+> node scripts/smoke-ios-pwa.mjs
+
+PASS iOS install and Web Push instructions (mobile UA)
+PASS manifest, apple-touch-icon, service worker and public asset precache
+PASS offline navigation renders read-only opt-in snapshot
+IOS PWA SMOKE: 3/3 PASS
+
+=== Actual CORS preflight with iOS/Android/invalid origins ===
+ORIGIN=capacitor://localhost
+HTTP/1.1 204 No Content
+Access-Control-Allow-Origin: capacitor://localhost
+Access-Control-Allow-Methods: GET, POST, OPTIONS
+Access-Control-Allow-Headers: Authorization, Content-Type
+vary: Origin
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+X-Frame-Options: DENY
+Date: Thu, 24 Dec 2026 14:26:00 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+ORIGIN=https://localhost
+HTTP/1.1 204 No Content
+Access-Control-Allow-Origin: https://localhost
+Access-Control-Allow-Methods: GET, POST, OPTIONS
+Access-Control-Allow-Headers: Authorization, Content-Type
+vary: Origin
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+X-Frame-Options: DENY
+Date: Thu, 24 Dec 2026 14:26:00 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+ORIGIN=null
+HTTP/1.1 403 Forbidden
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+X-Frame-Options: DENY
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+Date: Thu, 24 Dec 2026 14:26:00 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+ORIGIN=https://evil.example
+HTTP/1.1 403 Forbidden
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+X-Frame-Options: DENY
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+Date: Thu, 24 Dec 2026 14:26:00 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+=== Attempted native device archive ===
+macOS + Xcode required to compile device IPA
+
+YAML parsed PyYAML; Info.plist/PrivacyInfo parsed plistlib; storyboard/workspace/scheme parsed XML; both build scripts passed bash syntax.
+Initial PWA smoke fixture injected a snapshot into a profile without consent, which correctly got cleared on refresh. Test fixed to seed actual local profile consent + subscription and wait for app-generated snapshot; then 3/3 passed. No application source changed after clean extraction.
+All Web browser checks (29), static native local checks (14), Android cloud mock (3), iOS cloud mock (3), PWA checks (3) = 52/52. 41 automated tests. Hosted Apple/Supabase/WebKit build and signing remain pending.

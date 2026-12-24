@@ -1,0 +1,67 @@
+workflows:
+  renewflow-android-debug:
+    name: Renewflow Android Debug APK
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      node: 22.14.0
+      java: 21
+      vars:
+        NEXT_PUBLIC_DATA_MODE: local
+      # For cloud builds change mode to cloud and add your public env group below.
+      # groups:
+      #   - renewflow_cloud
+    scripts:
+      - name: Install Node dependencies
+        script: npm ci
+      - name: Check source
+        script: npm run typecheck && npm test
+      - name: Bundle and sync Android
+        script: npm run build:android && npx cap sync android
+      - name: Android SDK 35 and debug APK
+        script: |
+          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          cd android
+          chmod +x gradlew
+          ./gradlew --no-daemon --stacktrace assembleDebug
+    artifacts:
+      - android/app/build/outputs/apk/debug/app-debug.apk
+  renewflow-ios-unsigned:
+    name: Renewflow iOS Unsigned IPA
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      node: 22.14.0
+      xcode: 26.2
+      vars:
+        NEXT_PUBLIC_DATA_MODE: local
+      # Cloud: change local to cloud and add group renewflow_cloud
+    scripts:
+      - name: Verify and bundle
+        script: npm ci && npm run typecheck && npm test && npm run build:ios
+      - name: Install pods and sync
+        script: npx cap sync ios
+      - name: Device IPA (unsigned)
+        script: bash scripts/build-ios-unsigned.sh
+    artifacts:
+      - ios/App/output/Renewflow-unsigned.ipa
+  renewflow-ios-testflight:
+    name: Renewflow iOS TestFlight (paid signing)
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      node: 22.14.0
+      xcode: 26.2
+      groups:
+        - renewflow_ios_signing
+      vars:
+        NEXT_PUBLIC_DATA_MODE: local
+    scripts:
+      - name: Verify and bundle
+        script: npm ci && npm run typecheck && npm test && npm run build:ios
+      - name: Sync iOS
+        script: npx cap sync ios
+      - name: Sign and upload
+        script: |
+          export IOS_BUILD_NUMBER="${BUILD_NUMBER:?}"
+          bash scripts/build-ios-signed.sh

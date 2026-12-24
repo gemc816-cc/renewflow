@@ -1,0 +1,3222 @@
+[
+  {
+    "code": "AED",
+    "numeric_code": "784",
+    "name_en": "UAE Dirham",
+    "name_zh": "阿拉伯聯合大公國迪爾汗",
+    "countries": [
+      "AE"
+    ],
+    "country_names": [
+      "United Arab Emirates",
+      "阿拉伯聯合大公國"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "AFN",
+    "numeric_code": "971",
+    "name_en": "Afghani",
+    "name_zh": "阿富汗尼",
+    "countries": [
+      "AF"
+    ],
+    "country_names": [
+      "Afghanistan",
+      "阿富汗"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ALL",
+    "numeric_code": "008",
+    "name_en": "Lek",
+    "name_zh": "阿爾巴尼亞列克",
+    "countries": [
+      "AL"
+    ],
+    "country_names": [
+      "Albania",
+      "阿爾巴尼亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "AMD",
+    "numeric_code": "051",
+    "name_en": "Armenian Dram",
+    "name_zh": "亞美尼亞德拉姆",
+    "countries": [
+      "AM"
+    ],
+    "country_names": [
+      "Armenia",
+      "亞美尼亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ANG",
+    "numeric_code": "532",
+    "name_en": "Netherlands Antillean Guilder",
+    "name_zh": "荷屬安地列斯盾",
+    "countries": [
+      "CW",
+      "SX"
+    ],
+    "country_names": [
+      "Curaçao",
+      "Sint Maarten (Dutch part)",
+      "庫拉索",
+      "荷屬聖馬丁",
+      "Sint Maarten"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": false
+  },
+  {
+    "code": "AOA",
+    "numeric_code": "973",
+    "name_en": "Kwanza",
+    "name_zh": "安哥拉寬扎",
+    "countries": [
+      "AO"
+    ],
+    "country_names": [
+      "Angola",
+      "安哥拉"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ARS",
+    "numeric_code": "032",
+    "name_en": "Argentine Peso",
+    "name_zh": "阿根廷披索",
+    "countries": [
+      "AR"
+    ],
+    "country_names": [
+      "Argentina",
+      "阿根廷"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "AUD",
+    "numeric_code": "036",
+    "name_en": "Australian Dollar",
+    "name_zh": "澳幣",
+    "countries": [
+      "AU",
+      "CX",
+      "CC",
+      "HM",
+      "KI",
+      "NR",
+      "NF",
+      "TV"
+    ],
+    "country_names": [
+      "Australia",
+      "Christmas Island",
+      "Cocos (Keeling) Islands",
+      "Heard Island and McDonald Islands",
+      "Kiribati",
+      "Nauru",
+      "Norfolk Island",
+      "Tuvalu",
+      "澳洲",
+      "聖誕島",
+      "科克斯（基靈）群島",
+      "赫德島及麥唐納群島",
+      "Heard & McDonald Islands",
+      "吉里巴斯",
+      "諾魯",
+      "諾福克島",
+      "吐瓦魯"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "AWG",
+    "numeric_code": "533",
+    "name_en": "Aruban Florin",
+    "name_zh": "阿路巴盾",
+    "countries": [
+      "AW"
+    ],
+    "country_names": [
+      "Aruba",
+      "荷屬阿魯巴"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "AZN",
+    "numeric_code": "944",
+    "name_en": "Azerbaijan Manat",
+    "name_zh": "亞塞拜然馬納特",
+    "countries": [
+      "AZ"
+    ],
+    "country_names": [
+      "Azerbaijan",
+      "亞塞拜然"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BAM",
+    "numeric_code": "977",
+    "name_en": "Convertible Mark",
+    "name_zh": "波士尼亞-赫塞哥維納可轉換馬克",
+    "countries": [
+      "BA"
+    ],
+    "country_names": [
+      "Bosnia and Herzegovina",
+      "波士尼亞與赫塞哥維納",
+      "Bosnia & Herzegovina"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BBD",
+    "numeric_code": "052",
+    "name_en": "Barbados Dollar",
+    "name_zh": "巴貝多元",
+    "countries": [
+      "BB"
+    ],
+    "country_names": [
+      "Barbados",
+      "巴貝多"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BDT",
+    "numeric_code": "050",
+    "name_en": "Taka",
+    "name_zh": "孟加拉塔卡",
+    "countries": [
+      "BD"
+    ],
+    "country_names": [
+      "Bangladesh",
+      "孟加拉"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BGN",
+    "numeric_code": "975",
+    "name_en": "Bulgarian Lev",
+    "name_zh": "保加利亞新列弗",
+    "countries": [
+      "BG"
+    ],
+    "country_names": [
+      "Bulgaria",
+      "保加利亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": false
+  },
+  {
+    "code": "BHD",
+    "numeric_code": "048",
+    "name_en": "Bahraini Dinar",
+    "name_zh": "巴林第納爾",
+    "countries": [
+      "BH"
+    ],
+    "country_names": [
+      "Bahrain",
+      "巴林"
+    ],
+    "pin_order": null,
+    "minor_units": 3,
+    "active": true
+  },
+  {
+    "code": "BIF",
+    "numeric_code": "108",
+    "name_en": "Burundi Franc",
+    "name_zh": "蒲隆地法郎",
+    "countries": [
+      "BI"
+    ],
+    "country_names": [
+      "Burundi",
+      "蒲隆地"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "BMD",
+    "numeric_code": "060",
+    "name_en": "Bermudian Dollar",
+    "name_zh": "百慕達幣",
+    "countries": [
+      "BM"
+    ],
+    "country_names": [
+      "Bermuda",
+      "百慕達"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BND",
+    "numeric_code": "096",
+    "name_en": "Brunei Dollar",
+    "name_zh": "汶萊元",
+    "countries": [
+      "BN"
+    ],
+    "country_names": [
+      "Brunei Darussalam",
+      "汶萊",
+      "Brunei"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BOB",
+    "numeric_code": "068",
+    "name_en": "Boliviano",
+    "name_zh": "玻利維亞諾",
+    "countries": [
+      "BO"
+    ],
+    "country_names": [
+      "Bolivia, Plurinational State of",
+      "玻利維亞",
+      "Bolivia"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BOV",
+    "numeric_code": "984",
+    "name_en": "Mvdol",
+    "name_zh": "玻利維亞幕多",
+    "countries": [
+      "BO"
+    ],
+    "country_names": [
+      "Bolivia, Plurinational State of",
+      "玻利維亞",
+      "Bolivia"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BRL",
+    "numeric_code": "986",
+    "name_en": "Brazilian Real",
+    "name_zh": "巴西雷亞爾",
+    "countries": [
+      "BR"
+    ],
+    "country_names": [
+      "Brazil",
+      "巴西"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BSD",
+    "numeric_code": "044",
+    "name_en": "Bahamian Dollar",
+    "name_zh": "巴哈馬元",
+    "countries": [
+      "BS"
+    ],
+    "country_names": [
+      "Bahamas",
+      "巴哈馬"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BTN",
+    "numeric_code": "064",
+    "name_en": "Ngultrum",
+    "name_zh": "不丹那特倫",
+    "countries": [
+      "BT"
+    ],
+    "country_names": [
+      "Bhutan",
+      "不丹"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BWP",
+    "numeric_code": "072",
+    "name_en": "Pula",
+    "name_zh": "波札那普拉",
+    "countries": [
+      "BW"
+    ],
+    "country_names": [
+      "Botswana",
+      "波札那"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BYN",
+    "numeric_code": "933",
+    "name_en": "Belarusian Ruble",
+    "name_zh": "白俄羅斯盧布",
+    "countries": [
+      "BY"
+    ],
+    "country_names": [
+      "Belarus",
+      "白俄羅斯"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "BZD",
+    "numeric_code": "084",
+    "name_en": "Belize Dollar",
+    "name_zh": "貝里斯元",
+    "countries": [
+      "BZ"
+    ],
+    "country_names": [
+      "Belize",
+      "貝里斯"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CAD",
+    "numeric_code": "124",
+    "name_en": "Canadian Dollar",
+    "name_zh": "加幣",
+    "countries": [
+      "CA"
+    ],
+    "country_names": [
+      "Canada",
+      "加拿大"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CDF",
+    "numeric_code": "976",
+    "name_en": "Congolese Franc",
+    "name_zh": "剛果法郎",
+    "countries": [
+      "CD"
+    ],
+    "country_names": [
+      "Congo, The Democratic Republic of the",
+      "剛果（金夏沙）",
+      "Congo - Kinshasa"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CHE",
+    "numeric_code": "947",
+    "name_en": "WIR Euro",
+    "name_zh": "歐元 (WIR)",
+    "countries": [
+      "CH"
+    ],
+    "country_names": [
+      "Switzerland",
+      "瑞士"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CHF",
+    "numeric_code": "756",
+    "name_en": "Swiss Franc",
+    "name_zh": "瑞士法郎",
+    "countries": [
+      "CH",
+      "LI"
+    ],
+    "country_names": [
+      "Switzerland",
+      "Liechtenstein",
+      "瑞士",
+      "列支敦斯登"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CHW",
+    "numeric_code": "948",
+    "name_en": "WIR Franc",
+    "name_zh": "法郎 (WIR)",
+    "countries": [
+      "CH"
+    ],
+    "country_names": [
+      "Switzerland",
+      "瑞士"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CLF",
+    "numeric_code": "990",
+    "name_en": "Unidad de Fomento",
+    "name_zh": "卡林油達佛曼跎",
+    "countries": [
+      "CL"
+    ],
+    "country_names": [
+      "Chile",
+      "智利"
+    ],
+    "pin_order": null,
+    "minor_units": 4,
+    "active": true
+  },
+  {
+    "code": "CLP",
+    "numeric_code": "152",
+    "name_en": "Chilean Peso",
+    "name_zh": "智利披索",
+    "countries": [
+      "CL"
+    ],
+    "country_names": [
+      "Chile",
+      "智利"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "CNY",
+    "numeric_code": "156",
+    "name_en": "Yuan Renminbi",
+    "name_zh": "人民幣",
+    "countries": [
+      "CN"
+    ],
+    "country_names": [
+      "China",
+      "中國"
+    ],
+    "pin_order": 7,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "COP",
+    "numeric_code": "170",
+    "name_en": "Colombian Peso",
+    "name_zh": "哥倫比亞披索",
+    "countries": [
+      "CO"
+    ],
+    "country_names": [
+      "Colombia",
+      "哥倫比亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "COU",
+    "numeric_code": "970",
+    "name_en": "Unidad de Valor Real",
+    "name_zh": "哥倫比亞幣 (COU)",
+    "countries": [
+      "CO"
+    ],
+    "country_names": [
+      "Colombia",
+      "哥倫比亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CRC",
+    "numeric_code": "188",
+    "name_en": "Costa Rican Colon",
+    "name_zh": "哥斯大黎加科朗",
+    "countries": [
+      "CR"
+    ],
+    "country_names": [
+      "Costa Rica",
+      "哥斯大黎加"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CUC",
+    "numeric_code": "931",
+    "name_en": "Peso Convertible",
+    "name_zh": "古巴可轉換披索",
+    "countries": [
+      "CU"
+    ],
+    "country_names": [
+      "Cuba",
+      "古巴"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": false
+  },
+  {
+    "code": "CUP",
+    "numeric_code": "192",
+    "name_en": "Cuban Peso",
+    "name_zh": "古巴披索",
+    "countries": [
+      "CU"
+    ],
+    "country_names": [
+      "Cuba",
+      "古巴"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CVE",
+    "numeric_code": "132",
+    "name_en": "Cabo Verde Escudo",
+    "name_zh": "維德角埃斯庫多",
+    "countries": [
+      "CV"
+    ],
+    "country_names": [
+      "Cabo Verde",
+      "維德角",
+      "Cape Verde"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "CZK",
+    "numeric_code": "203",
+    "name_en": "Czech Koruna",
+    "name_zh": "捷克克朗",
+    "countries": [
+      "CZ"
+    ],
+    "country_names": [
+      "Czechia",
+      "捷克"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "DJF",
+    "numeric_code": "262",
+    "name_en": "Djibouti Franc",
+    "name_zh": "吉布地法郎",
+    "countries": [
+      "DJ"
+    ],
+    "country_names": [
+      "Djibouti",
+      "吉布地"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "DKK",
+    "numeric_code": "208",
+    "name_en": "Danish Krone",
+    "name_zh": "丹麥克朗",
+    "countries": [
+      "DK",
+      "FO",
+      "GL"
+    ],
+    "country_names": [
+      "Denmark",
+      "Faroe Islands",
+      "Greenland",
+      "丹麥",
+      "法羅群島",
+      "格陵蘭"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "DOP",
+    "numeric_code": "214",
+    "name_en": "Dominican Peso",
+    "name_zh": "多明尼加披索",
+    "countries": [
+      "DO"
+    ],
+    "country_names": [
+      "Dominican Republic",
+      "多明尼加共和國"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "DZD",
+    "numeric_code": "012",
+    "name_en": "Algerian Dinar",
+    "name_zh": "阿爾及利亞第納爾",
+    "countries": [
+      "DZ"
+    ],
+    "country_names": [
+      "Algeria",
+      "阿爾及利亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "EGP",
+    "numeric_code": "818",
+    "name_en": "Egyptian Pound",
+    "name_zh": "埃及鎊",
+    "countries": [
+      "EG"
+    ],
+    "country_names": [
+      "Egypt",
+      "埃及"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ERN",
+    "numeric_code": "232",
+    "name_en": "Nakfa",
+    "name_zh": "厄利垂亞納可法",
+    "countries": [
+      "ER"
+    ],
+    "country_names": [
+      "Eritrea",
+      "厄利垂亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ETB",
+    "numeric_code": "230",
+    "name_en": "Ethiopian Birr",
+    "name_zh": "衣索比亞比爾",
+    "countries": [
+      "ET"
+    ],
+    "country_names": [
+      "Ethiopia",
+      "衣索比亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "EUR",
+    "numeric_code": "978",
+    "name_en": "Euro",
+    "name_zh": "歐元",
+    "countries": [
+      "AD",
+      "AT",
+      "AX",
+      "BE",
+      "BG",
+      "BL",
+      "CY",
+      "DE",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GF",
+      "GP",
+      "GR",
+      "HR",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MC",
+      "ME",
+      "MF",
+      "MQ",
+      "MT",
+      "NL",
+      "PM",
+      "PT",
+      "RE",
+      "SI",
+      "SK",
+      "SM",
+      "TF",
+      "VA",
+      "XK",
+      "YT"
+    ],
+    "country_names": [
+      "Andorra",
+      "Austria",
+      "Åland Islands",
+      "Belgium",
+      "Bulgaria",
+      "Saint Barthélemy",
+      "Cyprus",
+      "Germany",
+      "Estonia",
+      "Spain",
+      "Finland",
+      "France",
+      "French Guiana",
+      "Guadeloupe",
+      "Greece",
+      "Croatia",
+      "Ireland",
+      "Italy",
+      "Lithuania",
+      "Luxembourg",
+      "Latvia",
+      "Monaco",
+      "Montenegro",
+      "Saint Martin (French part)",
+      "Martinique",
+      "Malta",
+      "Netherlands",
+      "Saint Pierre and Miquelon",
+      "Portugal",
+      "Réunion",
+      "Slovenia",
+      "Slovakia",
+      "San Marino",
+      "French Southern Territories",
+      "Holy See (Vatican City State)",
+      "XK",
+      "Mayotte",
+      "安道爾",
+      "奧地利",
+      "奧蘭群島",
+      "比利時",
+      "保加利亞",
+      "聖巴瑟米",
+      "St. Barthélemy",
+      "賽普勒斯",
+      "德國",
+      "愛沙尼亞",
+      "西班牙",
+      "芬蘭",
+      "法國",
+      "法屬圭亞那",
+      "瓜地洛普",
+      "希臘",
+      "克羅埃西亞",
+      "愛爾蘭",
+      "義大利",
+      "立陶宛",
+      "盧森堡",
+      "拉脫維亞",
+      "摩納哥",
+      "蒙特內哥羅",
+      "法屬聖馬丁",
+      "St. Martin",
+      "馬丁尼克",
+      "馬爾他",
+      "荷蘭",
+      "聖皮埃與密克隆群島",
+      "St. Pierre & Miquelon",
+      "葡萄牙",
+      "留尼旺",
+      "斯洛維尼亞",
+      "斯洛伐克",
+      "聖馬利諾",
+      "法屬南部屬地",
+      "梵蒂岡",
+      "Vatican City",
+      "科索沃",
+      "Kosovo",
+      "馬約特島"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "FJD",
+    "numeric_code": "242",
+    "name_en": "Fiji Dollar",
+    "name_zh": "斐濟元",
+    "countries": [
+      "FJ"
+    ],
+    "country_names": [
+      "Fiji",
+      "斐濟"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "FKP",
+    "numeric_code": "238",
+    "name_en": "Falkland Islands Pound",
+    "name_zh": "福克蘭群島鎊",
+    "countries": [
+      "FK"
+    ],
+    "country_names": [
+      "Falkland Islands (Malvinas)",
+      "福克蘭群島",
+      "Falkland Islands"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "GBP",
+    "numeric_code": "826",
+    "name_en": "Pound Sterling",
+    "name_zh": "英鎊",
+    "countries": [
+      "GB",
+      "GG",
+      "IM",
+      "JE"
+    ],
+    "country_names": [
+      "United Kingdom",
+      "Guernsey",
+      "Isle of Man",
+      "Jersey",
+      "英國",
+      "根息",
+      "曼島",
+      "澤西島"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "GEL",
+    "numeric_code": "981",
+    "name_en": "Lari",
+    "name_zh": "喬治亞拉里",
+    "countries": [
+      "GE"
+    ],
+    "country_names": [
+      "Georgia",
+      "喬治亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "GHS",
+    "numeric_code": "936",
+    "name_en": "Ghana Cedi",
+    "name_zh": "迦納塞地",
+    "countries": [
+      "GH"
+    ],
+    "country_names": [
+      "Ghana",
+      "迦納"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "GIP",
+    "numeric_code": "292",
+    "name_en": "Gibraltar Pound",
+    "name_zh": "直布羅陀鎊",
+    "countries": [
+      "GI"
+    ],
+    "country_names": [
+      "Gibraltar",
+      "直布羅陀"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "GMD",
+    "numeric_code": "270",
+    "name_en": "Dalasi",
+    "name_zh": "甘比亞達拉西",
+    "countries": [
+      "GM"
+    ],
+    "country_names": [
+      "Gambia",
+      "甘比亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "GNF",
+    "numeric_code": "324",
+    "name_en": "Guinean Franc",
+    "name_zh": "幾內亞法郎",
+    "countries": [
+      "GN"
+    ],
+    "country_names": [
+      "Guinea",
+      "幾內亞"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "GTQ",
+    "numeric_code": "320",
+    "name_en": "Quetzal",
+    "name_zh": "瓜地馬拉格查爾",
+    "countries": [
+      "GT"
+    ],
+    "country_names": [
+      "Guatemala",
+      "瓜地馬拉"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "GYD",
+    "numeric_code": "328",
+    "name_en": "Guyana Dollar",
+    "name_zh": "圭亞那元",
+    "countries": [
+      "GY"
+    ],
+    "country_names": [
+      "Guyana",
+      "蓋亞那"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "HKD",
+    "numeric_code": "344",
+    "name_en": "Hong Kong Dollar",
+    "name_zh": "港幣",
+    "countries": [
+      "HK"
+    ],
+    "country_names": [
+      "Hong Kong",
+      "中國香港特別行政區",
+      "Hong Kong SAR China"
+    ],
+    "pin_order": 8,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "HNL",
+    "numeric_code": "340",
+    "name_en": "Lempira",
+    "name_zh": "洪都拉斯倫皮拉",
+    "countries": [
+      "HN"
+    ],
+    "country_names": [
+      "Honduras",
+      "宏都拉斯"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "HRK",
+    "numeric_code": "191",
+    "name_en": "Kuna",
+    "name_zh": "克羅埃西亞庫納",
+    "countries": [
+      "HR"
+    ],
+    "country_names": [
+      "Croatia",
+      "克羅埃西亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": false
+  },
+  {
+    "code": "HTG",
+    "numeric_code": "332",
+    "name_en": "Gourde",
+    "name_zh": "海地古德",
+    "countries": [
+      "HT"
+    ],
+    "country_names": [
+      "Haiti",
+      "海地"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "HUF",
+    "numeric_code": "348",
+    "name_en": "Forint",
+    "name_zh": "匈牙利福林",
+    "countries": [
+      "HU"
+    ],
+    "country_names": [
+      "Hungary",
+      "匈牙利"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "IDR",
+    "numeric_code": "360",
+    "name_en": "Rupiah",
+    "name_zh": "印尼盾",
+    "countries": [
+      "ID"
+    ],
+    "country_names": [
+      "Indonesia",
+      "印尼"
+    ],
+    "pin_order": 4,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ILS",
+    "numeric_code": "376",
+    "name_en": "New Israeli Sheqel",
+    "name_zh": "以色列新謝克爾",
+    "countries": [
+      "IL",
+      "PS"
+    ],
+    "country_names": [
+      "Israel",
+      "Palestine, State of",
+      "以色列",
+      "巴勒斯坦自治區",
+      "Palestinian Territories"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "INR",
+    "numeric_code": "356",
+    "name_en": "Indian Rupee",
+    "name_zh": "印度盧比",
+    "countries": [
+      "IN",
+      "BT"
+    ],
+    "country_names": [
+      "India",
+      "Bhutan",
+      "印度",
+      "不丹"
+    ],
+    "pin_order": 5,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "IQD",
+    "numeric_code": "368",
+    "name_en": "Iraqi Dinar",
+    "name_zh": "伊拉克第納爾",
+    "countries": [
+      "IQ"
+    ],
+    "country_names": [
+      "Iraq",
+      "伊拉克"
+    ],
+    "pin_order": null,
+    "minor_units": 3,
+    "active": true
+  },
+  {
+    "code": "IRR",
+    "numeric_code": "364",
+    "name_en": "Iranian Rial",
+    "name_zh": "伊朗里亞爾",
+    "countries": [
+      "IR"
+    ],
+    "country_names": [
+      "Iran, Islamic Republic of",
+      "伊朗",
+      "Iran"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ISK",
+    "numeric_code": "352",
+    "name_en": "Iceland Krona",
+    "name_zh": "冰島克朗",
+    "countries": [
+      "IS"
+    ],
+    "country_names": [
+      "Iceland",
+      "冰島"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "JMD",
+    "numeric_code": "388",
+    "name_en": "Jamaican Dollar",
+    "name_zh": "牙買加元",
+    "countries": [
+      "JM"
+    ],
+    "country_names": [
+      "Jamaica",
+      "牙買加"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "JOD",
+    "numeric_code": "400",
+    "name_en": "Jordanian Dinar",
+    "name_zh": "約旦第納爾",
+    "countries": [
+      "JO"
+    ],
+    "country_names": [
+      "Jordan",
+      "約旦"
+    ],
+    "pin_order": null,
+    "minor_units": 3,
+    "active": true
+  },
+  {
+    "code": "JPY",
+    "numeric_code": "392",
+    "name_en": "Yen",
+    "name_zh": "日圓",
+    "countries": [
+      "JP"
+    ],
+    "country_names": [
+      "Japan",
+      "日本"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "KES",
+    "numeric_code": "404",
+    "name_en": "Kenyan Shilling",
+    "name_zh": "肯尼亞先令",
+    "countries": [
+      "KE"
+    ],
+    "country_names": [
+      "Kenya",
+      "肯亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "KGS",
+    "numeric_code": "417",
+    "name_en": "Som",
+    "name_zh": "吉爾吉斯索姆",
+    "countries": [
+      "KG"
+    ],
+    "country_names": [
+      "Kyrgyzstan",
+      "吉爾吉斯"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "KHR",
+    "numeric_code": "116",
+    "name_en": "Riel",
+    "name_zh": "柬埔寨瑞爾",
+    "countries": [
+      "KH"
+    ],
+    "country_names": [
+      "Cambodia",
+      "柬埔寨"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "KMF",
+    "numeric_code": "174",
+    "name_en": "Comorian Franc",
+    "name_zh": "科摩羅法郎",
+    "countries": [
+      "KM"
+    ],
+    "country_names": [
+      "Comoros",
+      "葛摩"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "KPW",
+    "numeric_code": "408",
+    "name_en": "North Korean Won",
+    "name_zh": "北韓元",
+    "countries": [
+      "KP"
+    ],
+    "country_names": [
+      "Korea, Democratic People's Republic of",
+      "北韓",
+      "North Korea"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "KRW",
+    "numeric_code": "410",
+    "name_en": "Won",
+    "name_zh": "韓元",
+    "countries": [
+      "KR"
+    ],
+    "country_names": [
+      "Korea, Republic of",
+      "南韓",
+      "South Korea"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "KWD",
+    "numeric_code": "414",
+    "name_en": "Kuwaiti Dinar",
+    "name_zh": "科威特第納爾",
+    "countries": [
+      "KW"
+    ],
+    "country_names": [
+      "Kuwait",
+      "科威特"
+    ],
+    "pin_order": null,
+    "minor_units": 3,
+    "active": true
+  },
+  {
+    "code": "KYD",
+    "numeric_code": "136",
+    "name_en": "Cayman Islands Dollar",
+    "name_zh": "開曼群島元",
+    "countries": [
+      "KY"
+    ],
+    "country_names": [
+      "Cayman Islands",
+      "開曼群島"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "KZT",
+    "numeric_code": "398",
+    "name_en": "Tenge",
+    "name_zh": "哈薩克堅戈",
+    "countries": [
+      "KZ"
+    ],
+    "country_names": [
+      "Kazakhstan",
+      "哈薩克"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "LAK",
+    "numeric_code": "418",
+    "name_en": "Lao Kip",
+    "name_zh": "寮國基普",
+    "countries": [
+      "LA"
+    ],
+    "country_names": [
+      "Lao People's Democratic Republic",
+      "寮國",
+      "Laos"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "LBP",
+    "numeric_code": "422",
+    "name_en": "Lebanese Pound",
+    "name_zh": "黎巴嫩鎊",
+    "countries": [
+      "LB"
+    ],
+    "country_names": [
+      "Lebanon",
+      "黎巴嫩"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "LKR",
+    "numeric_code": "144",
+    "name_en": "Sri Lanka Rupee",
+    "name_zh": "斯里蘭卡盧比",
+    "countries": [
+      "LK"
+    ],
+    "country_names": [
+      "Sri Lanka",
+      "斯里蘭卡"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "LRD",
+    "numeric_code": "430",
+    "name_en": "Liberian Dollar",
+    "name_zh": "賴比瑞亞元",
+    "countries": [
+      "LR"
+    ],
+    "country_names": [
+      "Liberia",
+      "賴比瑞亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "LSL",
+    "numeric_code": "426",
+    "name_en": "Loti",
+    "name_zh": "賴索托洛蒂",
+    "countries": [
+      "LS"
+    ],
+    "country_names": [
+      "Lesotho",
+      "賴索托"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "LYD",
+    "numeric_code": "434",
+    "name_en": "Libyan Dinar",
+    "name_zh": "利比亞第納爾",
+    "countries": [
+      "LY"
+    ],
+    "country_names": [
+      "Libya",
+      "利比亞"
+    ],
+    "pin_order": null,
+    "minor_units": 3,
+    "active": true
+  },
+  {
+    "code": "MAD",
+    "numeric_code": "504",
+    "name_en": "Moroccan Dirham",
+    "name_zh": "摩洛哥迪拉姆",
+    "countries": [
+      "MA",
+      "EH"
+    ],
+    "country_names": [
+      "Morocco",
+      "Western Sahara",
+      "摩洛哥",
+      "西撒哈拉"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MDL",
+    "numeric_code": "498",
+    "name_en": "Moldovan Leu",
+    "name_zh": "摩爾多瓦列伊",
+    "countries": [
+      "MD"
+    ],
+    "country_names": [
+      "Moldova, Republic of",
+      "摩爾多瓦",
+      "Moldova"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MGA",
+    "numeric_code": "969",
+    "name_en": "Malagasy Ariary",
+    "name_zh": "馬達加斯加阿里亞里",
+    "countries": [
+      "MG"
+    ],
+    "country_names": [
+      "Madagascar",
+      "馬達加斯加"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MKD",
+    "numeric_code": "807",
+    "name_en": "Denar",
+    "name_zh": "馬其頓第納爾",
+    "countries": [
+      "MK"
+    ],
+    "country_names": [
+      "North Macedonia",
+      "北馬其頓"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MMK",
+    "numeric_code": "104",
+    "name_en": "Kyat",
+    "name_zh": "緬甸元",
+    "countries": [
+      "MM"
+    ],
+    "country_names": [
+      "Myanmar",
+      "緬甸",
+      "Myanmar (Burma)"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MNT",
+    "numeric_code": "496",
+    "name_en": "Tugrik",
+    "name_zh": "蒙古圖格里克",
+    "countries": [
+      "MN"
+    ],
+    "country_names": [
+      "Mongolia",
+      "蒙古"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MOP",
+    "numeric_code": "446",
+    "name_en": "Pataca",
+    "name_zh": "澳門元",
+    "countries": [
+      "MO"
+    ],
+    "country_names": [
+      "Macao",
+      "中國澳門特別行政區",
+      "Macao SAR China"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MRU",
+    "numeric_code": "929",
+    "name_en": "Ouguiya",
+    "name_zh": "茅利塔尼亞烏吉亞",
+    "countries": [
+      "MR"
+    ],
+    "country_names": [
+      "Mauritania",
+      "茅利塔尼亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MUR",
+    "numeric_code": "480",
+    "name_en": "Mauritius Rupee",
+    "name_zh": "模里西斯盧比",
+    "countries": [
+      "MU"
+    ],
+    "country_names": [
+      "Mauritius",
+      "模里西斯"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MVR",
+    "numeric_code": "462",
+    "name_en": "Rufiyaa",
+    "name_zh": "馬爾地夫盧非亞",
+    "countries": [
+      "MV"
+    ],
+    "country_names": [
+      "Maldives",
+      "馬爾地夫"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MWK",
+    "numeric_code": "454",
+    "name_en": "Malawi Kwacha",
+    "name_zh": "馬拉維克瓦查",
+    "countries": [
+      "MW"
+    ],
+    "country_names": [
+      "Malawi",
+      "馬拉威"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MXN",
+    "numeric_code": "484",
+    "name_en": "Mexican Peso",
+    "name_zh": "墨西哥披索",
+    "countries": [
+      "MX"
+    ],
+    "country_names": [
+      "Mexico",
+      "墨西哥"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MXV",
+    "numeric_code": "979",
+    "name_en": "Mexican Unidad de Inversion (UDI)",
+    "name_zh": "墨西哥轉換單位 (UDI)",
+    "countries": [
+      "MX"
+    ],
+    "country_names": [
+      "Mexico",
+      "墨西哥"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MYR",
+    "numeric_code": "458",
+    "name_en": "Malaysian Ringgit",
+    "name_zh": "馬來西亞令吉",
+    "countries": [
+      "MY"
+    ],
+    "country_names": [
+      "Malaysia",
+      "馬來西亞"
+    ],
+    "pin_order": 9,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "MZN",
+    "numeric_code": "943",
+    "name_en": "Mozambique Metical",
+    "name_zh": "莫三比克梅蒂卡爾",
+    "countries": [
+      "MZ"
+    ],
+    "country_names": [
+      "Mozambique",
+      "莫三比克"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "NAD",
+    "numeric_code": "516",
+    "name_en": "Namibia Dollar",
+    "name_zh": "納米比亞元",
+    "countries": [
+      "NA"
+    ],
+    "country_names": [
+      "Namibia",
+      "納米比亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "NGN",
+    "numeric_code": "566",
+    "name_en": "Naira",
+    "name_zh": "奈及利亞奈拉",
+    "countries": [
+      "NG"
+    ],
+    "country_names": [
+      "Nigeria",
+      "奈及利亞"
+    ],
+    "pin_order": 1,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "NIO",
+    "numeric_code": "558",
+    "name_en": "Cordoba Oro",
+    "name_zh": "尼加拉瓜科多巴",
+    "countries": [
+      "NI"
+    ],
+    "country_names": [
+      "Nicaragua",
+      "尼加拉瓜"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "NOK",
+    "numeric_code": "578",
+    "name_en": "Norwegian Krone",
+    "name_zh": "挪威克朗",
+    "countries": [
+      "NO",
+      "SJ",
+      "BV"
+    ],
+    "country_names": [
+      "Norway",
+      "Svalbard and Jan Mayen",
+      "Bouvet Island",
+      "挪威",
+      "挪威屬斯瓦巴及尖棉",
+      "Svalbard & Jan Mayen",
+      "布威島"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "NPR",
+    "numeric_code": "524",
+    "name_en": "Nepalese Rupee",
+    "name_zh": "尼泊爾盧比",
+    "countries": [
+      "NP"
+    ],
+    "country_names": [
+      "Nepal",
+      "尼泊爾"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "NZD",
+    "numeric_code": "554",
+    "name_en": "New Zealand Dollar",
+    "name_zh": "紐西蘭幣",
+    "countries": [
+      "NZ",
+      "CK",
+      "NU",
+      "PN",
+      "TK"
+    ],
+    "country_names": [
+      "New Zealand",
+      "Cook Islands",
+      "Niue",
+      "Pitcairn",
+      "Tokelau",
+      "紐西蘭",
+      "庫克群島",
+      "紐埃島",
+      "皮特肯群島",
+      "Pitcairn Islands",
+      "托克勞群島"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "OMR",
+    "numeric_code": "512",
+    "name_en": "Rial Omani",
+    "name_zh": "阿曼里亞爾",
+    "countries": [
+      "OM"
+    ],
+    "country_names": [
+      "Oman",
+      "阿曼"
+    ],
+    "pin_order": null,
+    "minor_units": 3,
+    "active": true
+  },
+  {
+    "code": "PAB",
+    "numeric_code": "590",
+    "name_en": "Balboa",
+    "name_zh": "巴拿馬巴波亞",
+    "countries": [
+      "PA"
+    ],
+    "country_names": [
+      "Panama",
+      "巴拿馬"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "PEN",
+    "numeric_code": "604",
+    "name_en": "Sol",
+    "name_zh": "秘魯太陽幣",
+    "countries": [
+      "PE"
+    ],
+    "country_names": [
+      "Peru",
+      "秘魯"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "PGK",
+    "numeric_code": "598",
+    "name_en": "Kina",
+    "name_zh": "巴布亞紐幾內亞基那",
+    "countries": [
+      "PG"
+    ],
+    "country_names": [
+      "Papua New Guinea",
+      "巴布亞紐幾內亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "PHP",
+    "numeric_code": "608",
+    "name_en": "Philippine Peso",
+    "name_zh": "菲律賓披索",
+    "countries": [
+      "PH"
+    ],
+    "country_names": [
+      "Philippines",
+      "菲律賓"
+    ],
+    "pin_order": 3,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "PKR",
+    "numeric_code": "586",
+    "name_en": "Pakistan Rupee",
+    "name_zh": "巴基斯坦盧比",
+    "countries": [
+      "PK"
+    ],
+    "country_names": [
+      "Pakistan",
+      "巴基斯坦"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "PLN",
+    "numeric_code": "985",
+    "name_en": "Zloty",
+    "name_zh": "波蘭茲羅提",
+    "countries": [
+      "PL"
+    ],
+    "country_names": [
+      "Poland",
+      "波蘭"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "PYG",
+    "numeric_code": "600",
+    "name_en": "Guarani",
+    "name_zh": "巴拉圭瓜拉尼",
+    "countries": [
+      "PY"
+    ],
+    "country_names": [
+      "Paraguay",
+      "巴拉圭"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "QAR",
+    "numeric_code": "634",
+    "name_en": "Qatari Rial",
+    "name_zh": "卡達里亞爾",
+    "countries": [
+      "QA"
+    ],
+    "country_names": [
+      "Qatar",
+      "卡達"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "RON",
+    "numeric_code": "946",
+    "name_en": "Romanian Leu",
+    "name_zh": "羅馬尼亞列伊",
+    "countries": [
+      "RO"
+    ],
+    "country_names": [
+      "Romania",
+      "羅馬尼亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "RSD",
+    "numeric_code": "941",
+    "name_en": "Serbian Dinar",
+    "name_zh": "塞爾維亞戴納",
+    "countries": [
+      "RS"
+    ],
+    "country_names": [
+      "Serbia",
+      "塞爾維亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "RUB",
+    "numeric_code": "643",
+    "name_en": "Russian Ruble",
+    "name_zh": "俄羅斯盧布",
+    "countries": [
+      "RU"
+    ],
+    "country_names": [
+      "Russian Federation",
+      "俄羅斯",
+      "Russia"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "RWF",
+    "numeric_code": "646",
+    "name_en": "Rwanda Franc",
+    "name_zh": "盧安達法郎",
+    "countries": [
+      "RW"
+    ],
+    "country_names": [
+      "Rwanda",
+      "盧安達"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "SAR",
+    "numeric_code": "682",
+    "name_en": "Saudi Riyal",
+    "name_zh": "沙烏地里亞爾",
+    "countries": [
+      "SA"
+    ],
+    "country_names": [
+      "Saudi Arabia",
+      "沙烏地阿拉伯"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SBD",
+    "numeric_code": "090",
+    "name_en": "Solomon Islands Dollar",
+    "name_zh": "索羅門群島元",
+    "countries": [
+      "SB"
+    ],
+    "country_names": [
+      "Solomon Islands",
+      "索羅門群島"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SCR",
+    "numeric_code": "690",
+    "name_en": "Seychelles Rupee",
+    "name_zh": "塞席爾盧比",
+    "countries": [
+      "SC"
+    ],
+    "country_names": [
+      "Seychelles",
+      "塞席爾"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SDG",
+    "numeric_code": "938",
+    "name_en": "Sudanese Pound",
+    "name_zh": "蘇丹鎊",
+    "countries": [
+      "SD"
+    ],
+    "country_names": [
+      "Sudan",
+      "蘇丹"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SEK",
+    "numeric_code": "752",
+    "name_en": "Swedish Krona",
+    "name_zh": "瑞典克朗",
+    "countries": [
+      "SE"
+    ],
+    "country_names": [
+      "Sweden",
+      "瑞典"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SGD",
+    "numeric_code": "702",
+    "name_en": "Singapore Dollar",
+    "name_zh": "新加坡幣",
+    "countries": [
+      "SG",
+      "BN"
+    ],
+    "country_names": [
+      "Singapore",
+      "Brunei Darussalam",
+      "新加坡",
+      "汶萊",
+      "Brunei"
+    ],
+    "pin_order": 10,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SHP",
+    "numeric_code": "654",
+    "name_en": "Saint Helena Pound",
+    "name_zh": "聖赫勒拿鎊",
+    "countries": [
+      "SH"
+    ],
+    "country_names": [
+      "Saint Helena, Ascension and Tristan da Cunha",
+      "聖赫勒拿島",
+      "St. Helena"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SLE",
+    "numeric_code": "925",
+    "name_en": "Leone",
+    "name_zh": "獅子山利昂",
+    "countries": [
+      "SL"
+    ],
+    "country_names": [
+      "Sierra Leone",
+      "獅子山"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SLL",
+    "numeric_code": "694",
+    "name_en": "Leone",
+    "name_zh": "獅子山利昂 (1964—2022)",
+    "countries": [
+      "SL"
+    ],
+    "country_names": [
+      "Sierra Leone",
+      "獅子山"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": false
+  },
+  {
+    "code": "SOS",
+    "numeric_code": "706",
+    "name_en": "Somali Shilling",
+    "name_zh": "索馬利亞先令",
+    "countries": [
+      "SO"
+    ],
+    "country_names": [
+      "Somalia",
+      "索馬利亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SRD",
+    "numeric_code": "968",
+    "name_en": "Surinam Dollar",
+    "name_zh": "蘇利南元",
+    "countries": [
+      "SR"
+    ],
+    "country_names": [
+      "Suriname",
+      "蘇利南"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SSP",
+    "numeric_code": "728",
+    "name_en": "South Sudanese Pound",
+    "name_zh": "南蘇丹鎊",
+    "countries": [
+      "SS"
+    ],
+    "country_names": [
+      "South Sudan",
+      "南蘇丹"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "STN",
+    "numeric_code": "930",
+    "name_en": "Dobra",
+    "name_zh": "聖多美島和普林西比島多布拉",
+    "countries": [
+      "ST"
+    ],
+    "country_names": [
+      "Sao Tome and Principe",
+      "聖多美普林西比",
+      "São Tomé & Príncipe"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SVC",
+    "numeric_code": "222",
+    "name_en": "El Salvador Colon",
+    "name_zh": "薩爾瓦多科郎",
+    "countries": [
+      "SV"
+    ],
+    "country_names": [
+      "El Salvador",
+      "薩爾瓦多"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SYP",
+    "numeric_code": "760",
+    "name_en": "Syrian Pound",
+    "name_zh": "敘利亞鎊",
+    "countries": [
+      "SY"
+    ],
+    "country_names": [
+      "Syrian Arab Republic",
+      "敘利亞",
+      "Syria"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "SZL",
+    "numeric_code": "748",
+    "name_en": "Lilangeni",
+    "name_zh": "史瓦帝尼朗吉尼",
+    "countries": [
+      "SZ"
+    ],
+    "country_names": [
+      "Eswatini",
+      "史瓦帝尼"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "THB",
+    "numeric_code": "764",
+    "name_en": "Baht",
+    "name_zh": "泰銖",
+    "countries": [
+      "TH"
+    ],
+    "country_names": [
+      "Thailand",
+      "泰國"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "TJS",
+    "numeric_code": "972",
+    "name_en": "Somoni",
+    "name_zh": "塔吉克索莫尼",
+    "countries": [
+      "TJ"
+    ],
+    "country_names": [
+      "Tajikistan",
+      "塔吉克"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "TMT",
+    "numeric_code": "934",
+    "name_en": "Turkmenistan New Manat",
+    "name_zh": "土庫曼馬納特",
+    "countries": [
+      "TM"
+    ],
+    "country_names": [
+      "Turkmenistan",
+      "土庫曼"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "TND",
+    "numeric_code": "788",
+    "name_en": "Tunisian Dinar",
+    "name_zh": "突尼西亞第納爾",
+    "countries": [
+      "TN"
+    ],
+    "country_names": [
+      "Tunisia",
+      "突尼西亞"
+    ],
+    "pin_order": null,
+    "minor_units": 3,
+    "active": true
+  },
+  {
+    "code": "TOP",
+    "numeric_code": "776",
+    "name_en": "Pa’anga",
+    "name_zh": "東加潘加",
+    "countries": [
+      "TO"
+    ],
+    "country_names": [
+      "Tonga",
+      "東加"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "TRY",
+    "numeric_code": "949",
+    "name_en": "Turkish Lira",
+    "name_zh": "土耳其里拉",
+    "countries": [
+      "TR"
+    ],
+    "country_names": [
+      "Türkiye",
+      "土耳其"
+    ],
+    "pin_order": 2,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "TTD",
+    "numeric_code": "780",
+    "name_en": "Trinidad and Tobago Dollar",
+    "name_zh": "千里達及托巴哥元",
+    "countries": [
+      "TT"
+    ],
+    "country_names": [
+      "Trinidad and Tobago",
+      "千里達及托巴哥",
+      "Trinidad & Tobago"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "TWD",
+    "numeric_code": "901",
+    "name_en": "New Taiwan Dollar",
+    "name_zh": "新臺幣 新台幣",
+    "countries": [
+      "TW"
+    ],
+    "country_names": [
+      "Taiwan, Province of China",
+      "台灣",
+      "Taiwan",
+      "臺灣"
+    ],
+    "pin_order": 6,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "TZS",
+    "numeric_code": "834",
+    "name_en": "Tanzanian Shilling",
+    "name_zh": "坦尚尼亞先令",
+    "countries": [
+      "TZ"
+    ],
+    "country_names": [
+      "Tanzania, United Republic of",
+      "坦尚尼亞",
+      "Tanzania"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "UAH",
+    "numeric_code": "980",
+    "name_en": "Hryvnia",
+    "name_zh": "烏克蘭格里夫納",
+    "countries": [
+      "UA"
+    ],
+    "country_names": [
+      "Ukraine",
+      "烏克蘭"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "UGX",
+    "numeric_code": "800",
+    "name_en": "Uganda Shilling",
+    "name_zh": "烏干達先令",
+    "countries": [
+      "UG"
+    ],
+    "country_names": [
+      "Uganda",
+      "烏干達"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "USD",
+    "numeric_code": "840",
+    "name_en": "US Dollar",
+    "name_zh": "美元",
+    "countries": [
+      "US",
+      "AS",
+      "BQ",
+      "EC",
+      "GU",
+      "HT",
+      "IO",
+      "MH",
+      "FM",
+      "MP",
+      "PW",
+      "PR",
+      "SV",
+      "TC",
+      "TL",
+      "UM",
+      "VG",
+      "VI",
+      "ZW"
+    ],
+    "country_names": [
+      "United States",
+      "American Samoa",
+      "Bonaire, Sint Eustatius and Saba",
+      "Ecuador",
+      "Guam",
+      "Haiti",
+      "British Indian Ocean Territory",
+      "Marshall Islands",
+      "Micronesia, Federated States of",
+      "Northern Mariana Islands",
+      "Palau",
+      "Puerto Rico",
+      "El Salvador",
+      "Turks and Caicos Islands",
+      "Timor-Leste",
+      "United States Minor Outlying Islands",
+      "Virgin Islands, British",
+      "Virgin Islands, U.S.",
+      "Zimbabwe",
+      "美國",
+      "美屬薩摩亞",
+      "荷蘭加勒比區",
+      "Caribbean Netherlands",
+      "厄瓜多",
+      "關島",
+      "海地",
+      "英屬印度洋領地",
+      "馬紹爾群島",
+      "密克羅尼西亞",
+      "Micronesia",
+      "北馬利安納群島",
+      "帛琉",
+      "波多黎各",
+      "薩爾瓦多",
+      "土克斯及開科斯群島",
+      "Turks & Caicos Islands",
+      "東帝汶",
+      "美國本土外小島嶼",
+      "U.S. Outlying Islands",
+      "英屬維京群島",
+      "British Virgin Islands",
+      "美屬維京群島",
+      "U.S. Virgin Islands",
+      "辛巴威"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "USN",
+    "numeric_code": "997",
+    "name_en": "US Dollar (Next day)",
+    "name_zh": "美元（次日）",
+    "countries": [
+      "US"
+    ],
+    "country_names": [
+      "United States",
+      "美國"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "UYI",
+    "numeric_code": "940",
+    "name_en": "Uruguay Peso en Unidades Indexadas (UI)",
+    "name_zh": "烏拉圭披索（指數單位）",
+    "countries": [
+      "UY"
+    ],
+    "country_names": [
+      "Uruguay",
+      "烏拉圭"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "UYU",
+    "numeric_code": "858",
+    "name_en": "Peso Uruguayo",
+    "name_zh": "烏拉圭披索",
+    "countries": [
+      "UY"
+    ],
+    "country_names": [
+      "Uruguay",
+      "烏拉圭"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "UYW",
+    "numeric_code": "927",
+    "name_en": "Unidad Previsional",
+    "name_zh": "Unidad Previsional",
+    "countries": [
+      "UY"
+    ],
+    "country_names": [
+      "Uruguay",
+      "烏拉圭"
+    ],
+    "pin_order": null,
+    "minor_units": 4,
+    "active": true
+  },
+  {
+    "code": "UZS",
+    "numeric_code": "860",
+    "name_en": "Uzbekistan Sum",
+    "name_zh": "烏茲別克索姆",
+    "countries": [
+      "UZ"
+    ],
+    "country_names": [
+      "Uzbekistan",
+      "烏茲別克"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "VED",
+    "numeric_code": "926",
+    "name_en": "Bolívar Soberano",
+    "name_zh": "Bolívar Soberano",
+    "countries": [
+      "VE"
+    ],
+    "country_names": [
+      "Venezuela, Bolivarian Republic of",
+      "委內瑞拉",
+      "Venezuela"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "VES",
+    "numeric_code": "928",
+    "name_en": "Bolívar Soberano",
+    "name_zh": "委內瑞拉玻利瓦",
+    "countries": [
+      "VE"
+    ],
+    "country_names": [
+      "Venezuela, Bolivarian Republic of",
+      "委內瑞拉",
+      "Venezuela"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "VND",
+    "numeric_code": "704",
+    "name_en": "Dong",
+    "name_zh": "越南盾",
+    "countries": [
+      "VN"
+    ],
+    "country_names": [
+      "Viet Nam",
+      "越南",
+      "Vietnam"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "VUV",
+    "numeric_code": "548",
+    "name_en": "Vatu",
+    "name_zh": "萬那杜瓦圖",
+    "countries": [
+      "VU"
+    ],
+    "country_names": [
+      "Vanuatu",
+      "萬那杜"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "WST",
+    "numeric_code": "882",
+    "name_en": "Tala",
+    "name_zh": "西薩摩亞塔拉",
+    "countries": [
+      "WS"
+    ],
+    "country_names": [
+      "Samoa",
+      "薩摩亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "XAF",
+    "numeric_code": "950",
+    "name_en": "CFA Franc BEAC",
+    "name_zh": "中非法郎",
+    "countries": [
+      "CM",
+      "CF",
+      "TD",
+      "CG",
+      "GQ",
+      "GA"
+    ],
+    "country_names": [
+      "Cameroon",
+      "Central African Republic",
+      "Chad",
+      "Congo",
+      "Equatorial Guinea",
+      "Gabon",
+      "喀麥隆",
+      "中非共和國",
+      "查德",
+      "剛果（布拉薩）",
+      "Congo - Brazzaville",
+      "赤道幾內亞",
+      "加彭"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "XAG",
+    "numeric_code": "961",
+    "name_en": "Silver",
+    "name_zh": "白銀",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XAU",
+    "numeric_code": "959",
+    "name_en": "Gold",
+    "name_zh": "黃金",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XBA",
+    "numeric_code": "955",
+    "name_en": "Bond Markets Unit European Composite Unit (EURCO)",
+    "name_zh": "歐洲綜合單位",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XBB",
+    "numeric_code": "956",
+    "name_en": "Bond Markets Unit European Monetary Unit (E.M.U.-6)",
+    "name_zh": "歐洲貨幣單位 (XBB)",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XBC",
+    "numeric_code": "957",
+    "name_en": "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)",
+    "name_zh": "歐洲會計單位 (XBC)",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XBD",
+    "numeric_code": "958",
+    "name_en": "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)",
+    "name_zh": "歐洲會計單位 (XBD)",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XCD",
+    "numeric_code": "951",
+    "name_en": "East Caribbean Dollar",
+    "name_zh": "格瑞那達元",
+    "countries": [
+      "AI",
+      "AG",
+      "DM",
+      "GD",
+      "MS",
+      "KN",
+      "LC",
+      "VC"
+    ],
+    "country_names": [
+      "Anguilla",
+      "Antigua and Barbuda",
+      "Dominica",
+      "Grenada",
+      "Montserrat",
+      "Saint Kitts and Nevis",
+      "Saint Lucia",
+      "Saint Vincent and the Grenadines",
+      "安奎拉",
+      "安地卡及巴布達",
+      "Antigua & Barbuda",
+      "多米尼克",
+      "格瑞那達",
+      "蒙哲臘",
+      "聖克里斯多福及尼維斯",
+      "St. Kitts & Nevis",
+      "聖露西亞",
+      "St. Lucia",
+      "聖文森及格瑞那丁",
+      "St. Vincent & Grenadines"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "XDR",
+    "numeric_code": "960",
+    "name_en": "SDR (Special Drawing Right)",
+    "name_zh": "特殊提款權",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XOF",
+    "numeric_code": "952",
+    "name_en": "CFA Franc BCEAO",
+    "name_zh": "西非法郎",
+    "countries": [
+      "BJ",
+      "BF",
+      "CI",
+      "GW",
+      "ML",
+      "NE",
+      "SN",
+      "TG"
+    ],
+    "country_names": [
+      "Benin",
+      "Burkina Faso",
+      "Côte d'Ivoire",
+      "Guinea-Bissau",
+      "Mali",
+      "Niger",
+      "Senegal",
+      "Togo",
+      "貝南",
+      "布吉納法索",
+      "象牙海岸",
+      "Côte d’Ivoire",
+      "幾內亞比索",
+      "馬利",
+      "尼日",
+      "塞內加爾",
+      "多哥"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "XPD",
+    "numeric_code": "964",
+    "name_en": "Palladium",
+    "name_zh": "帕拉狄昂",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XPF",
+    "numeric_code": "953",
+    "name_en": "CFP Franc",
+    "name_zh": "太平洋法郎",
+    "countries": [
+      "NC",
+      "PF",
+      "WF"
+    ],
+    "country_names": [
+      "New Caledonia",
+      "French Polynesia",
+      "Wallis and Futuna",
+      "新喀里多尼亞",
+      "法屬玻里尼西亞",
+      "瓦利斯群島和富圖那群島",
+      "Wallis & Futuna"
+    ],
+    "pin_order": null,
+    "minor_units": 0,
+    "active": true
+  },
+  {
+    "code": "XPT",
+    "numeric_code": "962",
+    "name_en": "Platinum",
+    "name_zh": "白金",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XSU",
+    "numeric_code": "994",
+    "name_en": "Sucre",
+    "name_zh": "蘇克雷貨幣",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XTS",
+    "numeric_code": "963",
+    "name_en": "Codes specifically reserved for testing purposes",
+    "name_zh": "測試用貨幣代碼",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XUA",
+    "numeric_code": "965",
+    "name_en": "ADB Unit of Account",
+    "name_zh": "亞洲開發銀行計價單位",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "XXX",
+    "numeric_code": "999",
+    "name_en": "The codes assigned for transactions where no currency is involved",
+    "name_zh": "未知貨幣",
+    "countries": [],
+    "country_names": [],
+    "pin_order": null,
+    "minor_units": null,
+    "active": true
+  },
+  {
+    "code": "YER",
+    "numeric_code": "886",
+    "name_en": "Yemeni Rial",
+    "name_zh": "葉門里亞爾",
+    "countries": [
+      "YE"
+    ],
+    "country_names": [
+      "Yemen",
+      "葉門"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ZAR",
+    "numeric_code": "710",
+    "name_en": "Rand",
+    "name_zh": "南非蘭特",
+    "countries": [
+      "ZA",
+      "LS",
+      "NA"
+    ],
+    "country_names": [
+      "South Africa",
+      "Lesotho",
+      "Namibia",
+      "南非",
+      "賴索托",
+      "納米比亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ZMW",
+    "numeric_code": "967",
+    "name_en": "Zambian Kwacha",
+    "name_zh": "尚比亞克瓦查",
+    "countries": [
+      "ZM"
+    ],
+    "country_names": [
+      "Zambia",
+      "尚比亞"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ZWL",
+    "numeric_code": "932",
+    "name_en": "Zimbabwe Dollar",
+    "name_zh": "辛巴威元 (2009)",
+    "countries": [
+      "ZW"
+    ],
+    "country_names": [
+      "Zimbabwe",
+      "辛巴威"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": false
+  },
+  {
+    "code": "XCG",
+    "numeric_code": "532",
+    "name_en": "Caribbean Guilder",
+    "name_zh": "加勒比盾",
+    "countries": [
+      "CW",
+      "SX"
+    ],
+    "country_names": [
+      "Curaçao",
+      "Sint Maarten (Dutch part)",
+      "庫拉索",
+      "荷屬聖馬丁",
+      "Sint Maarten"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  },
+  {
+    "code": "ZWG",
+    "numeric_code": "924",
+    "name_en": "Zimbabwe Gold",
+    "name_zh": "辛巴威金",
+    "countries": [
+      "ZW"
+    ],
+    "country_names": [
+      "Zimbabwe",
+      "辛巴威"
+    ],
+    "pin_order": null,
+    "minor_units": 2,
+    "active": true
+  }
+]

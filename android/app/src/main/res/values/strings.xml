@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Renewflow</string>
+    <string name="title_activity_main">Renewflow</string>
+    <string name="package_name">com.renewflow.app</string>
+    <string name="custom_url_scheme">com.renewflow.app</string>
+</resources>

@@ -1,0 +1,27 @@
+project_id = "renewflow"
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+[db]
+port = 54322
+major_version = 15
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:3000"
+additional_redirect_urls = ["http://127.0.0.1:3000/auth/verify", "http://127.0.0.1:3000/auth/recovery", "http://localhost:3000/auth/verify", "http://localhost:3000/auth/recovery", "http://127.0.0.1:3000/auth/email-change", "http://localhost:3000/auth/email-change"]
+minimum_password_length = 12
+password_requirements = "letters_digits"
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+double_confirm_changes = true
+max_frequency = "1m"
+[storage]
+enabled = true
+file_size_limit = "1MiB"
